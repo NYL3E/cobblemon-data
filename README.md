@@ -15,7 +15,7 @@ Every Pokémon, spawn rule, drop, TM, recipe, habitat and ride of **Cobblemon 1.
 | [json/rides.json](json/rides.json) | rideable Pokémon on land, in the air and in water: seats, stats, speed | 148 |
 | [json/mods.json](json/mods.json) | the most downloaded add-ons, compared with the code of 1.8.4 | 271 |
 
-The same tables for people: [an Excel workbook](cobblemon-1.8.4-spreadsheet.xlsx) with filters, and [CSV files](csv).
+The same tables for people: [an Excel workbook](cobblemon-1.8.4-spreadsheet.xlsx) with filters, and [CSV files](csv). Prefer notebooks? The files are also [on Kaggle](https://www.kaggle.com/datasets/pokenyle/cobblemon-data).
 
 ## Load it
 
@@ -56,6 +56,15 @@ print(french["bulbasaur"])   # Bulbizarre
 | `pokemon` | who spawns: `id`, `form`, `alpha`, `level` (lowest and highest), `role` in the herd, `heldItem` |
 
 `nearbyBlocks` means one of these blocks, at most 4 blocks away sideways and 2 up or down.
+
+## What the raw files do not tell you
+
+A `.jar` is a zip, and its spawn rules are plain JSON, so you can read them yourself. Four things surprised us:
+
+- **Presets add, they do not restrict.** A rule names presets such as `natural` or `urban`, each with its own conditions. When the rule and the preset both hold a list, the lists are joined and one match is enough: `natural` with `treetop` means on the ground *or* in a tree.
+- **Some tags are empty.** A biome tag points to other tags, and some of those only exist with another mod. 632 of the 5,176 rules do nothing with Cobblemon alone. They look like the others; here they carry `needsMod`.
+- **A release can change the results without changing a rule.** The spawn files of 1.8.3 and 1.8.4 say the same thing, but 1.8.3 lacked seventeen lists of structures, so 459 rules, for 162 Pokémon, could not work.
+- **In a herd, the level is not the one of the rule.** It is drawn once for the herd, then kept within the range of each member. `level` gives the result for each Pokémon.
 
 ## Good to know
 
