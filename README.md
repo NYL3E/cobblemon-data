@@ -1,0 +1,85 @@
+# Cobblemon data in JSON and CSV
+
+Every Pokémon, spawn rule, drop, TM, recipe, habitat and ride of **Cobblemon 1.8.4** (Minecraft 1.21.1), read from the files of the mod. Names in English and French. No key, no account: load the files straight from a URL, for your Discord bot, your site or your spreadsheet.
+
+| File | What is inside | Entries |
+|---|---|---:|
+| [json/pokemon.json](json/pokemon.json) | names, types, base stats, abilities, catch rate, egg groups, evolutions with their conditions, forms | 1,025 |
+| [json/spawns.json](json/spawns.json) | every spawn rule: biomes, time, weather, height, light, nearby blocks, structures, levels, herds | 5,176 |
+| [json/learnsets.json](json/learnsets.json) | moves each Pokémon learns: by level, TM, egg, tutor | 1,025 |
+| [json/moves.json](json/moves.json) | type, category, power, accuracy, PP | 795 |
+| [json/drops.json](json/drops.json) | what each Pokémon can leave when it is knocked out | 945 |
+| [json/tms.json](json/tms.json) | recipe of every TM | 334 |
+| [json/recipes.json](json/recipes.json) | crafting grids, Campfire Pot, furnace, brewing stand, smithing table | 523 |
+| [json/habitats.json](json/habitats.json) | the habitats added in 1.8 and the Pokémon that live there | 51 |
+| [json/rides.json](json/rides.json) | rideable Pokémon on land, in the air and in water: seats, stats, speed | 148 |
+| [json/mods.json](json/mods.json) | the most downloaded add-ons, compared with the code of 1.8.4 | 271 |
+
+The same tables for people: [an Excel workbook](cobblemon-1.8.4-spreadsheet.xlsx) with filters, and [CSV files](csv).
+
+## Load it
+
+```js
+const BASE = 'https://cdn.jsdelivr.net/gh/NYL3E/cobblemon-data@1.8.4/json/';
+const load = (name) => fetch(`${BASE}${name}.json`).then((r) => r.json());
+
+const spawns = await load('spawns');
+const riolu = spawns.filter((rule) => rule.pokemon.some((p) => p.id === 'riolu'));
+console.log(riolu[0].rarity, riolu[0].biomes);   // rare [ 'minecraft:cherry_grove', 'minecraft:frozen_peaks', … ]
+```
+
+```python
+import json, urllib.request
+
+BASE = "https://cdn.jsdelivr.net/gh/NYL3E/cobblemon-data@1.8.4/json/"
+load = lambda name: json.load(urllib.request.urlopen(f"{BASE}{name}.json"))
+
+french = {p["id"]: p["name"]["fr"] for p in load("pokemon")}
+print(french["bulbasaur"])   # Bulbizarre
+```
+
+`@1.8.4` never changes. Replace it with `@main` to follow the newest version of the game. [jsDelivr](https://www.jsdelivr.com/) serves the files for free and allows requests from any website.
+
+## The fields of `spawns.json`
+
+| Field | Meaning |
+|---|---|
+| `id` | file and name of the rule in `data/cobblemon/spawn_pool_world` |
+| `rarity` | the game's own bucket: `common`, `uncommon`, `rare`, `ultra-rare`, or `boss` for a herd led by an Alpha |
+| `biomes` | vanilla biomes where the rule works, with the tags unfolded and the excluded biomes removed |
+| `biomeTags` | the raw tags, useful with a biome mod |
+| `position` | `grounded`, `surface`, `submerged`, `seafloor` or `fishing` |
+| `time`, `raining`, `thundering`, `moonPhase`, `canSeeSky`, `skyLight`, `light`, `minY`, `maxY`, `nearbyBlocks`, `structures`, `slimeChunk`, `fishing` | conditions, as the game reads them; a missing field means no condition |
+| `pokeSnack` | `required`: only around a placed Poké Snack. `never`: not around one. Missing: both |
+| `needsMod` | the rule needs a biome, a structure or a block from another mod, so it does nothing with Cobblemon alone |
+| `where` | the same conditions in words, in English and French |
+| `pokemon` | who spawns: `id`, `form`, `alpha`, `level` (lowest and highest), `role` in the herd, `heldItem` |
+
+`nearbyBlocks` means one of these blocks, at most 4 blocks away sideways and 2 up or down.
+
+## Good to know
+
+- Spawn weights and drop percentages are left out on purpose: rarity stops at the game's bucket.
+- Legendary, mythical, Ultra Beast and Paradox Pokémon have no spawn rule in Cobblemon alone.
+- 120 Pokémon have a file but are not in the game yet: `"inGame": false`.
+- A server or a modpack can change all of this with a datapack.
+- Mods are compared with the code, not played: `works` means that everything the mod calls still exists.
+
+## Tools built with this data
+
+- [Where every Pokémon spawns](https://pokerayou.academy/en/cobblemon-spawn-locations/), with a search by name and biome
+- [Crafting recipes with their grids](https://pokerayou.academy/en/cobblemon-crafting-recipes/), [TM recipes](https://pokerayou.academy/en/cobblemon-tm-recipes/) and [drops](https://pokerayou.academy/en/cobblemon-drops/)
+- [Command generator](https://pokerayou.academy/en/cobblemon-command-generator/) for `/spawnpokemon` and `/givepokemon`
+- [Mod checker](https://pokerayou.academy/en/cobblemon-mod-checker/): drop your mods folder, see which mods do not fit Cobblemon 1.8.4. Nothing is uploaded.
+
+Did you build something with it? Open an issue, we will add it here.
+
+## En français
+
+Les mêmes données avec les colonnes en français : [cobblemon-francais](https://github.com/NYL3E/cobblemon-francais). Les pages pour les joueurs : [pokerayou.academy/donnees](https://pokerayou.academy/donnees/).
+
+## Licence
+
+Facts read from the files of [Cobblemon](https://gitlab.com/cable-mc/cobblemon), published under MPL 2.0; this repository is shared under the same licence. A link back to this page helps other people find it.
+
+Made by the team of [PokéNyle](https://pokerayou.academy/), a free French Cobblemon server. Independent project, not affiliated with Cobblemon, Mojang, Nintendo or The Pokémon Company. Found a mistake? Open an issue with the name of the Pokémon.

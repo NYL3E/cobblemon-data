@@ -1,0 +1,544 @@
+{
+ "cobblemon": "1.8.4",
+ "minecraft": "1.21.1",
+ "updated": "2026-12-22",
+ "source": "Files of Cobblemon 1.8.4 (MPL-2.0), no addon",
+ "by": "https://pokerayou.academy/en/cobblemon-spreadsheet/",
+ "files": [
+  {
+   "file": "pokemon.json",
+   "count": 1025,
+   "bytes": 895462,
+   "what": "Every Pokémon: names, types, stats, abilities, evolutions, forms"
+  },
+  {
+   "file": "learnsets.json",
+   "count": 1025,
+   "bytes": 1472037,
+   "what": "Moves each Pokémon learns, by level, TM, egg and tutor"
+  },
+  {
+   "file": "moves.json",
+   "count": 795,
+   "bytes": 106629,
+   "what": "The moves of the game"
+  },
+  {
+   "file": "spawns.json",
+   "count": 5176,
+   "bytes": 4220515,
+   "what": "Every spawn rule: where, when, at what level"
+  },
+  {
+   "file": "drops.json",
+   "count": 945,
+   "bytes": 307582,
+   "what": "What each Pokémon can leave when it is knocked out"
+  },
+  {
+   "file": "tms.json",
+   "count": 334,
+   "bytes": 111219,
+   "what": "Recipe of every TM"
+  },
+  {
+   "file": "recipes.json",
+   "count": 523,
+   "bytes": 218304,
+   "what": "Crafting grids and other recipes",
+   "choices": {
+    "#cobblemon:berries": {
+     "fr": "Baie, au choix",
+     "en": "Any Berry",
+     "objets": [
+      "cobblemon:oran_berry",
+      "cobblemon:sitrus_berry",
+      "cobblemon:enigma_berry",
+      "cobblemon:figy_berry",
+      "cobblemon:wiki_berry",
+      "cobblemon:mago_berry",
+      "cobblemon:aguav_berry",
+      "cobblemon:iapapa_berry",
+      "cobblemon:cheri_berry",
+      "cobblemon:chesto_berry",
+      "cobblemon:pecha_berry",
+      "cobblemon:rawst_berry",
+      "cobblemon:aspear_berry",
+      "cobblemon:persim_berry",
+      "cobblemon:lum_berry",
+      "cobblemon:touga_berry",
+      "cobblemon:eggant_berry",
+      "cobblemon:leppa_berry",
+      "cobblemon:hopo_berry",
+      "cobblemon:pomeg_berry",
+      "cobblemon:kelpsy_berry",
+      "cobblemon:qualot_berry",
+      "cobblemon:hondew_berry",
+      "cobblemon:grepa_berry",
+      "cobblemon:tamato_berry",
+      "cobblemon:babiri_berry",
+      "cobblemon:charti_berry",
+      "cobblemon:chilan_berry",
+      "cobblemon:chople_berry",
+      "cobblemon:coba_berry",
+      "cobblemon:colbur_berry",
+      "cobblemon:haban_berry",
+      "cobblemon:kasib_berry",
+      "cobblemon:kebia_berry",
+      "cobblemon:occa_berry",
+      "cobblemon:passho_berry",
+      "cobblemon:payapa_berry",
+      "cobblemon:rindo_berry",
+      "cobblemon:roseli_berry",
+      "cobblemon:shuca_berry",
+      "cobblemon:tanga_berry",
+      "cobblemon:wacan_berry",
+      "cobblemon:yache_berry",
+      "cobblemon:kee_berry",
+      "cobblemon:maranga_berry",
+      "cobblemon:liechi_berry",
+      "cobblemon:ganlon_berry",
+      "cobblemon:salac_berry",
+      "cobblemon:petaya_berry",
+      "cobblemon:apicot_berry",
+      "cobblemon:lansat_berry",
+      "cobblemon:starf_berry",
+      "cobblemon:micle_berry",
+      "cobblemon:custap_berry",
+      "cobblemon:jaboca_berry",
+      "cobblemon:rowap_berry",
+      "cobblemon:razz_berry",
+      "cobblemon:bluk_berry",
+      "cobblemon:nanab_berry",
+      "cobblemon:wepear_berry",
+      "cobblemon:pinap_berry",
+      "cobblemon:cornn_berry",
+      "cobblemon:magost_berry",
+      "cobblemon:rabuta_berry",
+      "cobblemon:nomel_berry",
+      "cobblemon:spelon_berry",
+      "cobblemon:pamtre_berry",
+      "cobblemon:watmel_berry",
+      "cobblemon:durin_berry",
+      "cobblemon:belue_berry"
+     ]
+    },
+    "#minecraft:enchantable/fishing": {
+     "fr": "Canne à pêche ou Poké Canne",
+     "en": "Fishing Rod or any Poké Rod",
+     "objets": [
+      "minecraft:fishing_rod",
+      "cobblemon:poke_rod",
+      "cobblemon:slate_rod",
+      "cobblemon:azure_rod",
+      "cobblemon:verdant_rod",
+      "cobblemon:roseate_rod",
+      "cobblemon:citrine_rod",
+      "cobblemon:great_rod",
+      "cobblemon:ultra_rod",
+      "cobblemon:master_rod",
+      "cobblemon:safari_rod",
+      "cobblemon:fast_rod",
+      "cobblemon:level_rod",
+      "cobblemon:lure_rod",
+      "cobblemon:heavy_rod",
+      "cobblemon:love_rod",
+      "cobblemon:friend_rod",
+      "cobblemon:moon_rod",
+      "cobblemon:sport_rod",
+      "cobblemon:net_rod",
+      "cobblemon:dive_rod",
+      "cobblemon:nest_rod",
+      "cobblemon:repeat_rod",
+      "cobblemon:timer_rod",
+      "cobblemon:luxury_rod",
+      "cobblemon:premier_rod",
+      "cobblemon:dusk_rod",
+      "cobblemon:heal_rod",
+      "cobblemon:quick_rod",
+      "cobblemon:cherish_rod",
+      "cobblemon:park_rod",
+      "cobblemon:dream_rod",
+      "cobblemon:beast_rod",
+      "cobblemon:ancient_poke_rod",
+      "cobblemon:ancient_slate_rod",
+      "cobblemon:ancient_azure_rod",
+      "cobblemon:ancient_verdant_rod",
+      "cobblemon:ancient_roseate_rod",
+      "cobblemon:ancient_citrine_rod",
+      "cobblemon:ancient_ivory_rod",
+      "cobblemon:ancient_great_rod",
+      "cobblemon:ancient_ultra_rod",
+      "cobblemon:ancient_feather_rod",
+      "cobblemon:ancient_wing_rod",
+      "cobblemon:ancient_jet_rod",
+      "cobblemon:ancient_heavy_rod",
+      "cobblemon:ancient_leaden_rod",
+      "cobblemon:ancient_gigaton_rod",
+      "cobblemon:ancient_origin_rod"
+     ]
+    },
+    "#minecraft:wool": {
+     "fr": "Laine, au choix",
+     "en": "Any Wool",
+     "objets": [
+      "minecraft:white_wool",
+      "minecraft:orange_wool",
+      "minecraft:magenta_wool",
+      "minecraft:light_blue_wool",
+      "minecraft:yellow_wool",
+      "minecraft:lime_wool",
+      "minecraft:pink_wool",
+      "minecraft:gray_wool",
+      "minecraft:light_gray_wool",
+      "minecraft:cyan_wool",
+      "minecraft:purple_wool",
+      "minecraft:blue_wool",
+      "minecraft:brown_wool",
+      "minecraft:green_wool",
+      "minecraft:red_wool",
+      "minecraft:black_wool"
+     ]
+    },
+    "#cobblemon:plaques": {
+     "fr": "Plaque, au choix",
+     "en": "Any Plaque",
+     "objets": [
+      "cobblemon:white_plaque",
+      "cobblemon:light_gray_plaque",
+      "cobblemon:gray_plaque",
+      "cobblemon:black_plaque",
+      "cobblemon:brown_plaque",
+      "cobblemon:red_plaque",
+      "cobblemon:orange_plaque",
+      "cobblemon:yellow_plaque",
+      "cobblemon:lime_plaque",
+      "cobblemon:green_plaque",
+      "cobblemon:cyan_plaque",
+      "cobblemon:light_blue_plaque",
+      "cobblemon:blue_plaque",
+      "cobblemon:purple_plaque",
+      "cobblemon:magenta_plaque",
+      "cobblemon:pink_plaque"
+     ]
+    },
+    "#c:seeds": {
+     "fr": "Graines, au choix",
+     "en": "Any Seeds",
+     "objets": [
+      "minecraft:beetroot_seeds",
+      "minecraft:melon_seeds",
+      "minecraft:pumpkin_seeds",
+      "minecraft:torchflower_seeds",
+      "minecraft:wheat_seeds",
+      "cobblemon:vivichoke_seeds",
+      "cobblemon:red_mint_seeds",
+      "cobblemon:blue_mint_seeds",
+      "cobblemon:cyan_mint_seeds",
+      "cobblemon:pink_mint_seeds",
+      "cobblemon:green_mint_seeds",
+      "cobblemon:white_mint_seeds",
+      "cobblemon:electric_seed",
+      "cobblemon:grassy_seed",
+      "cobblemon:misty_seed",
+      "cobblemon:psychic_seed"
+     ]
+    },
+    "#c:concretes": {
+     "fr": "Béton, au choix",
+     "en": "Any Concrete",
+     "objets": [
+      "minecraft:white_concrete",
+      "minecraft:orange_concrete",
+      "minecraft:magenta_concrete",
+      "minecraft:light_blue_concrete",
+      "minecraft:yellow_concrete",
+      "minecraft:lime_concrete",
+      "minecraft:pink_concrete",
+      "minecraft:gray_concrete",
+      "minecraft:light_gray_concrete",
+      "minecraft:cyan_concrete",
+      "minecraft:purple_concrete",
+      "minecraft:blue_concrete",
+      "minecraft:brown_concrete",
+      "minecraft:green_concrete",
+      "minecraft:black_concrete",
+      "minecraft:red_concrete"
+     ]
+    },
+    "#minecraft:buttons": {
+     "fr": "Bouton, au choix",
+     "en": "Any Button",
+     "objets": [
+      "minecraft:oak_button",
+      "minecraft:spruce_button",
+      "minecraft:birch_button",
+      "minecraft:jungle_button",
+      "minecraft:acacia_button",
+      "minecraft:dark_oak_button",
+      "minecraft:crimson_button",
+      "minecraft:warped_button",
+      "minecraft:mangrove_button",
+      "minecraft:bamboo_button",
+      "minecraft:cherry_button",
+      "cobblemon:apricorn_button",
+      "cobblemon:saccharine_button",
+      "minecraft:stone_button",
+      "minecraft:polished_blackstone_button"
+     ]
+    },
+    "#minecraft:planks": {
+     "fr": "Planches, au choix",
+     "en": "Any Planks",
+     "objets": [
+      "minecraft:oak_planks",
+      "minecraft:spruce_planks",
+      "minecraft:birch_planks",
+      "minecraft:jungle_planks",
+      "minecraft:acacia_planks",
+      "minecraft:dark_oak_planks",
+      "minecraft:crimson_planks",
+      "minecraft:warped_planks",
+      "minecraft:mangrove_planks",
+      "minecraft:bamboo_planks",
+      "minecraft:cherry_planks",
+      "cobblemon:apricorn_planks",
+      "cobblemon:saccharine_planks"
+     ]
+    },
+    "#minecraft:wooden_slabs": {
+     "fr": "Dalle en bois, au choix",
+     "en": "Any Wooden Slab",
+     "objets": [
+      "minecraft:oak_slab",
+      "minecraft:spruce_slab",
+      "minecraft:birch_slab",
+      "minecraft:jungle_slab",
+      "minecraft:acacia_slab",
+      "minecraft:dark_oak_slab",
+      "minecraft:crimson_slab",
+      "minecraft:warped_slab",
+      "minecraft:mangrove_slab",
+      "minecraft:bamboo_slab",
+      "minecraft:cherry_slab",
+      "cobblemon:apricorn_slab",
+      "cobblemon:saccharine_slab"
+     ]
+    },
+    "#cobblemon:sandwich_veggies": {
+     "fr": "Garniture, au choix",
+     "en": "Any sandwich filling",
+     "objets": [
+      "cobblemon:medicinal_leek",
+      "cobblemon:hearty_grains",
+      "cobblemon:vivichoke",
+      "minecraft:baked_potato",
+      "minecraft:beetroot",
+      "minecraft:apple",
+      "cobblemon:tart_apple",
+      "cobblemon:sweet_apple",
+      "cobblemon:syrupy_apple"
+     ]
+    },
+    "#cobblemon:apricorns": {
+     "fr": "Noigrume, au choix",
+     "en": "Any Apricorn",
+     "objets": [
+      "cobblemon:black_apricorn",
+      "cobblemon:blue_apricorn",
+      "cobblemon:green_apricorn",
+      "cobblemon:pink_apricorn",
+      "cobblemon:red_apricorn",
+      "cobblemon:white_apricorn",
+      "cobblemon:yellow_apricorn"
+     ]
+    },
+    "#cobblemon:pokedex_screen": {
+     "fr": "Matière brillante, au choix",
+     "en": "Any glowing material",
+     "objets": [
+      "cobblemon:bright_powder",
+      "minecraft:glow_ink_sac",
+      "minecraft:redstone",
+      "minecraft:glowstone_dust",
+      "minecraft:blaze_powder",
+      "minecraft:prismarine_crystals",
+      "minecraft:amethyst_shard"
+     ]
+    },
+    "#c:foods/raw_meat": {
+     "fr": "Viande crue, au choix",
+     "en": "Any raw meat",
+     "objets": [
+      "minecraft:beef",
+      "minecraft:porkchop",
+      "minecraft:chicken",
+      "minecraft:rabbit",
+      "minecraft:mutton",
+      "cobblemon:tasty_tail"
+     ]
+    },
+    "#cobblemon:full_heal_bottles": {
+     "fr": "Antidote, Réveil, Anti-Brûle, Antigel ou Anti-Para",
+     "en": "Antidote, Awakening, Burn Heal, Ice Heal or Paralyze Heal",
+     "objets": [
+      "cobblemon:awakening",
+      "cobblemon:ice_heal",
+      "cobblemon:burn_heal",
+      "cobblemon:paralyze_heal",
+      "cobblemon:antidote"
+     ]
+    },
+    "#cobblemon:super_potion_ingredients": {
+     "fr": "Baie Figuy, Wiki, Mago, Gowav ou Papaya",
+     "en": "Figy, Wiki, Mago, Aguav or Iapapa Berry",
+     "objets": [
+      "cobblemon:figy_berry",
+      "cobblemon:wiki_berry",
+      "cobblemon:aguav_berry",
+      "cobblemon:mago_berry",
+      "cobblemon:iapapa_berry"
+     ]
+    },
+    "#cobblemon:saccharine_logs": {
+     "fr": "Bûche de saccarine, au choix",
+     "en": "Any Saccharine Log",
+     "objets": [
+      "cobblemon:saccharine_log",
+      "cobblemon:saccharine_log_slathered",
+      "cobblemon:saccharine_wood",
+      "cobblemon:stripped_saccharine_log",
+      "cobblemon:stripped_saccharine_wood"
+     ]
+    },
+    "#cobblemon:apricorn_logs": {
+     "fr": "Bûche de Noigrume, au choix",
+     "en": "Any Apricorn Log",
+     "objets": [
+      "cobblemon:apricorn_log",
+      "cobblemon:apricorn_wood",
+      "cobblemon:stripped_apricorn_log",
+      "cobblemon:stripped_apricorn_wood"
+     ]
+    },
+    "#cobblemon:terrain_plants": {
+     "fr": "Voltaconia, Verdracine, Brumefeuille ou Lucibell",
+     "en": "Voltaconia, Verdroot, Mistleaf or Lucibell",
+     "objets": [
+      "cobblemon:voltaconia",
+      "cobblemon:verdroot",
+      "cobblemon:mistleaf",
+      "cobblemon:lucibell"
+     ]
+    },
+    "#cobblemon:apples": {
+     "fr": "Pomme Acidulée, Sucrée ou Nectar",
+     "en": "Tart, Sweet or Syrupy Apple",
+     "objets": [
+      "cobblemon:tart_apple",
+      "cobblemon:sweet_apple",
+      "cobblemon:syrupy_apple"
+     ]
+    },
+    "#cobblemon:remedy_berries": {
+     "fr": "Baies sucrées, Baies lumineuses ou Branche Galanoa",
+     "en": "Sweet Berries, Glow Berries or Galarica Nuts",
+     "objets": [
+      "minecraft:sweet_berries",
+      "minecraft:glow_berries",
+      "cobblemon:galarica_nuts"
+     ]
+    },
+    "#c:chests/wooden": {
+     "fr": "Coffre",
+     "en": "Chest",
+     "objets": [
+      "minecraft:chest",
+      "minecraft:trapped_chest"
+     ]
+    },
+    "#c:drinks/milk": {
+     "fr": "Seau de lait ou Lait Meumeu",
+     "en": "Milk Bucket or Moomoo Milk",
+     "objets": [
+      "minecraft:milk_bucket",
+      "cobblemon:moomoo_milk"
+     ]
+    },
+    "#c:mushrooms": {
+     "fr": "Champignon rouge ou brun",
+     "en": "Red or Brown Mushroom",
+     "objets": [
+      "minecraft:red_mushroom",
+      "minecraft:brown_mushroom"
+     ]
+    },
+    "#minecraft:trimmable_armor": {
+     "fr": "Pièce d’armure, au choix",
+     "en": "Any armor piece",
+     "objets": [
+      "minecraft:leather_boots",
+      "minecraft:chainmail_boots",
+      "minecraft:golden_boots",
+      "minecraft:iron_boots",
+      "minecraft:diamond_boots",
+      "minecraft:netherite_boots",
+      "minecraft:leather_leggings",
+      "minecraft:chainmail_leggings",
+      "minecraft:golden_leggings",
+      "minecraft:iron_leggings",
+      "minecraft:diamond_leggings",
+      "minecraft:netherite_leggings",
+      "minecraft:leather_chestplate",
+      "minecraft:chainmail_chestplate",
+      "minecraft:golden_chestplate",
+      "minecraft:iron_chestplate",
+      "minecraft:diamond_chestplate",
+      "minecraft:netherite_chestplate",
+      "minecraft:leather_helmet",
+      "minecraft:chainmail_helmet",
+      "minecraft:golden_helmet",
+      "minecraft:iron_helmet",
+      "minecraft:diamond_helmet",
+      "minecraft:netherite_helmet",
+      "minecraft:turtle_helmet"
+     ]
+    },
+    "#minecraft:trim_materials": {
+     "fr": "Matériau d’ornement, au choix",
+     "en": "Any trim material",
+     "objets": [
+      "minecraft:iron_ingot",
+      "minecraft:copper_ingot",
+      "minecraft:gold_ingot",
+      "minecraft:lapis_lazuli",
+      "minecraft:emerald",
+      "minecraft:diamond",
+      "minecraft:netherite_ingot",
+      "minecraft:redstone",
+      "minecraft:quartz",
+      "minecraft:amethyst_shard"
+     ]
+    }
+   }
+  },
+  {
+   "file": "habitats.json",
+   "count": 51,
+   "bytes": 182975,
+   "what": "The 51 habitats added in 1.8 and who lives there"
+  },
+  {
+   "file": "rides.json",
+   "count": 148,
+   "bytes": 37015,
+   "what": "Pokémon you can ride, with their stats"
+  },
+  {
+   "file": "mods.json",
+   "count": 271,
+   "bytes": 56200,
+   "what": "Add-ons compared with the code of 1.8.4"
+  }
+ ]
+}

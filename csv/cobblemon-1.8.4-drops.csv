@@ -1,0 +1,2241 @@
+﻿No.,Pokémon,Item,How often,Up to,Where,Spawns in the wild,Item ID
+1,Bulbasaur,Melon Seeds,often,1,,yes,minecraft:melon_seeds
+1,Bulbasaur,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+2,Ivysaur,Melon Seeds,often,2,,yes,minecraft:melon_seeds
+2,Ivysaur,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+3,Venusaur,Melon Seeds,often,3,,yes,minecraft:melon_seeds
+3,Venusaur,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+4,Charmander,Blaze Powder,often,1,,yes,minecraft:blaze_powder
+4,Charmander,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+5,Charmeleon,Blaze Powder,often,2,,yes,minecraft:blaze_powder
+5,Charmeleon,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+6,Charizard,Blaze Powder,often,3,,yes,minecraft:blaze_powder
+6,Charizard,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+7,Squirtle,Turtle Scute,often,1,,yes,minecraft:turtle_scute
+7,Squirtle,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+8,Wartortle,Turtle Scute,often,2,,yes,minecraft:turtle_scute
+8,Wartortle,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+9,Blastoise,Turtle Scute,often,3,,yes,minecraft:turtle_scute
+9,Blastoise,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+10,Caterpie,String,often,1,,yes,minecraft:string
+10,Caterpie,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+11,Metapod,String,often,2,,yes,minecraft:string
+11,Metapod,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+12,Butterfree,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+12,Butterfree,Silver Powder,sometimes,1,,yes,cobblemon:silver_powder
+12,Butterfree,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+13,Weedle,String,often,1,,yes,minecraft:string
+13,Weedle,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+14,Kakuna,String,often,2,,yes,minecraft:string
+14,Kakuna,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+15,Beedrill,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+15,Beedrill,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+15,Beedrill,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+16,Pidgey,Feather,often,1,,yes,minecraft:feather
+16,Pidgey,Raw Chicken,often,1,,yes,minecraft:chicken
+16,Pidgey,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+17,Pidgeotto,Feather,often,2,,yes,minecraft:feather
+17,Pidgeotto,Raw Chicken,often,1,,yes,minecraft:chicken
+17,Pidgeotto,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+17,Pidgeotto,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+18,Pidgeot,Feather,often,3,,yes,minecraft:feather
+18,Pidgeot,Raw Chicken,often,1,,yes,minecraft:chicken
+18,Pidgeot,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+18,Pidgeot,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+19,Rattata,Rotten Flesh,often,1,,yes,minecraft:rotten_flesh
+19,Rattata,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+19,Alolan Rattata,Rotten Flesh,often,1,,yes,minecraft:rotten_flesh
+19,Alolan Rattata,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+20,Raticate,Rotten Flesh,often,2,,yes,minecraft:rotten_flesh
+20,Raticate,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+20,Alolan Raticate,Rotten Flesh,often,2,,yes,minecraft:rotten_flesh
+20,Alolan Raticate,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+21,Spearow,Feather,often,1,,yes,minecraft:feather
+21,Spearow,Raw Chicken,often,1,,yes,minecraft:chicken
+21,Spearow,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+21,Spearow,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+22,Fearow,Feather,often,2,,yes,minecraft:feather
+22,Fearow,Raw Chicken,often,1,,yes,minecraft:chicken
+22,Fearow,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+22,Fearow,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+23,Ekans,Razor Fang,sometimes,1,,yes,cobblemon:razor_fang
+24,Arbok,Razor Fang,sometimes,1,,yes,cobblemon:razor_fang
+25,Pikachu,Light Ball,sometimes,1,,yes,cobblemon:light_ball
+25,Pikachu,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+25,Pikachu,Thunder Stone,sometimes,1,,yes,cobblemon:thunder_stone
+26,Raichu,Light Ball,sometimes,1,,yes,cobblemon:light_ball
+26,Raichu,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+26,Raichu,Thunder Stone,sometimes,1,,yes,cobblemon:thunder_stone
+27,Sandshrew,Armadillo Scute,often,1,,yes,minecraft:armadillo_scute
+27,Sandshrew,Grip Claw,sometimes,1,,yes,cobblemon:grip_claw
+27,Sandshrew,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+27,Sandshrew,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+27,Alolan Sandshrew,Armadillo Scute,often,1,,yes,minecraft:armadillo_scute
+27,Alolan Sandshrew,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+27,Alolan Sandshrew,Grip Claw,sometimes,1,,yes,cobblemon:grip_claw
+27,Alolan Sandshrew,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+28,Sandslash,Armadillo Scute,often,2,,yes,minecraft:armadillo_scute
+28,Sandslash,Grip Claw,sometimes,1,,yes,cobblemon:grip_claw
+28,Sandslash,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+28,Sandslash,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+28,Alolan Sandslash,Armadillo Scute,often,2,,yes,minecraft:armadillo_scute
+28,Alolan Sandslash,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+28,Alolan Sandslash,Grip Claw,sometimes,1,,yes,cobblemon:grip_claw
+28,Alolan Sandslash,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+29,Nidoran♀,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+29,Nidoran♀,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+30,Nidorina,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+30,Nidorina,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+31,Nidoqueen,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+31,Nidoqueen,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+32,Nidoran♂,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+32,Nidoran♂,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+33,Nidorino,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+33,Nidorino,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+34,Nidoking,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+34,Nidoking,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+35,Clefairy,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+35,Clefairy,Fairy Feather,sometimes,1,,yes,cobblemon:fairy_feather
+35,Clefairy,Moon Stone,sometimes,1,,yes,cobblemon:moon_stone
+36,Clefable,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+36,Clefable,Fairy Feather,sometimes,1,,yes,cobblemon:fairy_feather
+36,Clefable,Moon Stone,sometimes,1,,yes,cobblemon:moon_stone
+37,Vulpix,Sweet Berries,often,3,,yes,minecraft:sweet_berries
+37,Vulpix,Charcoal,sometimes,1,,yes,minecraft:charcoal
+37,Vulpix,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+37,Alolan Vulpix,Snowball,often,1,,yes,minecraft:snowball
+37,Alolan Vulpix,Sweet Berries,often,3,,yes,minecraft:sweet_berries
+37,Alolan Vulpix,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+38,Ninetales,Sweet Berries,often,4,,yes,minecraft:sweet_berries
+38,Ninetales,Charcoal,sometimes,1,,yes,minecraft:charcoal
+38,Ninetales,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+38,Alolan Ninetales,Snowball,often,2,,yes,minecraft:snowball
+38,Alolan Ninetales,Sweet Berries,often,4,,yes,minecraft:sweet_berries
+38,Alolan Ninetales,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+39,Jigglypuff,Air Balloon,sometimes,1,,yes,cobblemon:air_balloon
+39,Jigglypuff,Moon Stone,sometimes,1,,yes,cobblemon:moon_stone
+39,Jigglypuff,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+40,Wigglytuff,Air Balloon,sometimes,1,,yes,cobblemon:air_balloon
+40,Wigglytuff,Moon Stone,sometimes,1,,yes,cobblemon:moon_stone
+40,Wigglytuff,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+41,Zubat,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+41,Zubat,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+41,Zubat,Razor Fang,sometimes,1,,yes,cobblemon:razor_fang
+42,Golbat,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+42,Golbat,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+42,Golbat,Razor Fang,sometimes,1,,yes,cobblemon:razor_fang
+43,Oddish,Absorb Bulb,sometimes,1,,yes,cobblemon:absorb_bulb
+43,Oddish,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+44,Gloom,Honey Bottle,often,2,,yes,minecraft:honey_bottle
+44,Gloom,Absorb Bulb,sometimes,1,,yes,cobblemon:absorb_bulb
+44,Gloom,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+45,Vileplume,Absorb Bulb,sometimes,1,,yes,cobblemon:absorb_bulb
+45,Vileplume,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+46,Paras,Red Mushroom,often,2,,yes,minecraft:red_mushroom
+46,Paras,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+47,Parasect,Red Mushroom,often,1,,yes,minecraft:red_mushroom
+47,Parasect,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+48,Venonat,String,often,1,,yes,minecraft:string
+48,Venonat,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+49,Venomoth,String,often,2,,yes,minecraft:string
+49,Venomoth,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+49,Venomoth,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+49,Venomoth,Silver Powder,sometimes,1,,yes,cobblemon:silver_powder
+50,Diglett,Dirt,often,1,,yes,minecraft:dirt
+50,Diglett,Big Root,sometimes,1,,yes,cobblemon:big_root
+50,Diglett,Potato,sometimes,1,,yes,minecraft:potato
+50,Diglett,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+50,Alolan Diglett,Coarse Dirt,often,1,,yes,minecraft:coarse_dirt
+50,Alolan Diglett,Big Root,sometimes,1,,yes,cobblemon:big_root
+50,Alolan Diglett,Potato,sometimes,1,,yes,minecraft:potato
+50,Alolan Diglett,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+51,Dugtrio,Dirt,often,2,,yes,minecraft:dirt
+51,Dugtrio,Big Root,sometimes,1,,yes,cobblemon:big_root
+51,Dugtrio,Potato,sometimes,1,,yes,minecraft:potato
+51,Dugtrio,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+51,Alolan Dugtrio,Coarse Dirt,often,2,,yes,minecraft:coarse_dirt
+51,Alolan Dugtrio,Big Root,sometimes,1,,yes,cobblemon:big_root
+51,Alolan Dugtrio,Potato,sometimes,1,,yes,minecraft:potato
+51,Alolan Dugtrio,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+52,Meowth,Gold Nugget,often,1,,yes,minecraft:gold_nugget
+52,Meowth,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+52,Meowth,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+52,Alolan Meowth,Gold Nugget,often,1,,yes,minecraft:gold_nugget
+52,Alolan Meowth,Bluk Berry,sometimes,1,,yes,cobblemon:bluk_berry
+52,Alolan Meowth,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+52,Galarian Meowth,Razor Claw,sometimes,1,,yes,cobblemon:razor_claw
+52,Galarian Meowth,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+53,Persian,Gold Nugget,often,2,,yes,minecraft:gold_nugget
+53,Persian,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+53,Persian,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+53,Alolan Persian,Gold Nugget,often,2,,yes,minecraft:gold_nugget
+53,Alolan Persian,Bluk Berry,sometimes,1,,yes,cobblemon:bluk_berry
+53,Alolan Persian,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+54,Psyduck,Feather,often,1,,yes,minecraft:feather
+54,Psyduck,Raw Chicken,often,1,,yes,minecraft:chicken
+54,Psyduck,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+55,Golduck,Feather,often,2,,yes,minecraft:feather
+55,Golduck,Raw Chicken,often,1,,yes,minecraft:chicken
+55,Golduck,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+56,Mankey,Muscle Band,sometimes,1,,yes,cobblemon:muscle_band
+56,Mankey,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+57,Primeape,Muscle Band,sometimes,1,,yes,cobblemon:muscle_band
+57,Primeape,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+58,Growlithe,Bone,often,1,,yes,minecraft:bone
+58,Growlithe,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+59,Arcanine,Bone,often,2,,yes,minecraft:bone
+59,Arcanine,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+60,Poliwag,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+60,Poliwag,King’s Rock,sometimes,1,,yes,cobblemon:kings_rock
+61,Poliwhirl,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+61,Poliwhirl,King’s Rock,sometimes,1,,yes,cobblemon:kings_rock
+62,Poliwrath,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+62,Poliwrath,King’s Rock,sometimes,1,,yes,cobblemon:kings_rock
+63,Abra,Ender Pearl,often,1,,yes,minecraft:ender_pearl
+63,Abra,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+63,Abra,Twisted Spoon,sometimes,1,,yes,cobblemon:twisted_spoon
+64,Kadabra,Ender Pearl,often,2,,yes,minecraft:ender_pearl
+64,Kadabra,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+64,Kadabra,Twisted Spoon,sometimes,1,,yes,cobblemon:twisted_spoon
+65,Alakazam,Ender Pearl,often,3,,yes,minecraft:ender_pearl
+65,Alakazam,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+65,Alakazam,Twisted Spoon,sometimes,1,,yes,cobblemon:twisted_spoon
+66,Machop,Focus Band,sometimes,1,,yes,cobblemon:focus_band
+66,Machop,Muscle Band,sometimes,1,,yes,cobblemon:muscle_band
+66,Machop,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+67,Machoke,Focus Band,sometimes,1,,yes,cobblemon:focus_band
+67,Machoke,Muscle Band,sometimes,1,,yes,cobblemon:muscle_band
+67,Machoke,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+68,Machamp,Focus Band,sometimes,1,,yes,cobblemon:focus_band
+68,Machamp,Muscle Band,sometimes,1,,yes,cobblemon:muscle_band
+68,Machamp,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+69,Bellsprout,Big Root,sometimes,1,,yes,cobblemon:big_root
+69,Bellsprout,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+70,Weepinbell,Big Root,sometimes,1,,yes,cobblemon:big_root
+70,Weepinbell,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+71,Victreebel,Big Root,sometimes,1,,yes,cobblemon:big_root
+71,Victreebel,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+72,Tentacool,Ink Sac,often,3,,yes,minecraft:ink_sac
+72,Tentacool,Glow Ink Sac,sometimes,3,,yes,minecraft:glow_ink_sac
+72,Tentacool,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+73,Tentacruel,Ink Sac,often,4,,yes,minecraft:ink_sac
+73,Tentacruel,Glow Ink Sac,sometimes,4,,yes,minecraft:glow_ink_sac
+73,Tentacruel,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+74,Geodude,Gravel,often,1,,yes,minecraft:gravel
+74,Geodude,Black Augurite,sometimes,1,,yes,cobblemon:black_augurite
+74,Geodude,Everstone,sometimes,1,,yes,cobblemon:everstone
+74,Geodude,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+74,Alolan Geodude,Raw Copper,often,1,,yes,minecraft:raw_copper
+74,Alolan Geodude,Cell Battery,sometimes,1,,yes,cobblemon:cell_battery
+74,Alolan Geodude,Magnet,sometimes,1,,yes,cobblemon:magnet
+74,Alolan Geodude,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+75,Graveler,Gravel,often,2,,yes,minecraft:gravel
+75,Graveler,Black Augurite,sometimes,1,,yes,cobblemon:black_augurite
+75,Graveler,Everstone,sometimes,1,,yes,cobblemon:everstone
+75,Graveler,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+75,Alolan Graveler,Raw Copper,often,2,,yes,minecraft:raw_copper
+75,Alolan Graveler,Cell Battery,sometimes,1,,yes,cobblemon:cell_battery
+75,Alolan Graveler,Magnet,sometimes,1,,yes,cobblemon:magnet
+75,Alolan Graveler,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+76,Golem,Gravel,often,3,,yes,minecraft:gravel
+76,Golem,Black Augurite,sometimes,1,,yes,cobblemon:black_augurite
+76,Golem,Everstone,sometimes,1,,yes,cobblemon:everstone
+76,Golem,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+76,Alolan Golem,Raw Copper,often,3,,yes,minecraft:raw_copper
+76,Alolan Golem,Cell Battery,sometimes,1,,yes,cobblemon:cell_battery
+76,Alolan Golem,Magnet,sometimes,1,,yes,cobblemon:magnet
+76,Alolan Golem,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+77,Ponyta,Leather,often,1,,yes,minecraft:leather
+77,Ponyta,Blaze Powder,sometimes,1,,yes,minecraft:blaze_powder
+77,Ponyta,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+77,Galarian Ponyta,Leather,often,1,,yes,minecraft:leather
+77,Galarian Ponyta,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+78,Rapidash,Leather,often,2,,yes,minecraft:leather
+78,Rapidash,Blaze Powder,sometimes,1,,yes,minecraft:blaze_powder
+78,Rapidash,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+78,Galarian Rapidash,Leather,often,2,,yes,minecraft:leather
+78,Galarian Rapidash,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+79,Slowpoke,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+79,Slowpoke,King’s Rock,sometimes,1,,yes,cobblemon:kings_rock
+79,Slowpoke,Lagging Tail,sometimes,1,,yes,cobblemon:lagging_tail
+79,Galarian Slowpoke,Galarica Nuts,often,1,,yes,cobblemon:galarica_nuts
+79,Galarian Slowpoke,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+79,Galarian Slowpoke,Lagging Tail,sometimes,1,,yes,cobblemon:lagging_tail
+80,Slowbro,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+80,Slowbro,King’s Rock,sometimes,1,,yes,cobblemon:kings_rock
+80,Slowbro,Lagging Tail,sometimes,1,,yes,cobblemon:lagging_tail
+80,Galarian Slowbro,Galarica Nuts,often,2,,yes,cobblemon:galarica_nuts
+80,Galarian Slowbro,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+80,Galarian Slowbro,Lagging Tail,sometimes,1,,yes,cobblemon:lagging_tail
+81,Magnemite,Raw Iron,often,1,,yes,minecraft:raw_iron
+81,Magnemite,Magnet,sometimes,1,,yes,cobblemon:magnet
+81,Magnemite,Metal Coat,sometimes,1,,yes,cobblemon:metal_coat
+81,Magnemite,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+82,Magneton,Raw Iron,often,2,,yes,minecraft:raw_iron
+82,Magneton,Magnet,sometimes,1,,yes,cobblemon:magnet
+82,Magneton,Metal Coat,sometimes,1,,yes,cobblemon:metal_coat
+82,Magneton,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+83,Farfetch’d,Feather,often,1,,yes,minecraft:feather
+83,Farfetch’d,Medicinal Leek,often,1,,yes,cobblemon:medicinal_leek
+83,Farfetch’d,Raw Chicken,often,1,,yes,minecraft:chicken
+83,Farfetch’d,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+83,Galarian Farfetch’d,Feather,often,1,,yes,minecraft:feather
+83,Galarian Farfetch’d,Medicinal Leek,often,1,,yes,cobblemon:medicinal_leek
+83,Galarian Farfetch’d,Raw Chicken,often,1,,yes,minecraft:chicken
+83,Galarian Farfetch’d,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+84,Doduo,Feather,often,1,,yes,minecraft:feather
+84,Doduo,Raw Chicken,often,1,,yes,minecraft:chicken
+84,Doduo,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+84,Doduo,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+85,Dodrio,Feather,often,2,,yes,minecraft:feather
+85,Dodrio,Raw Chicken,often,1,,yes,minecraft:chicken
+85,Dodrio,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+85,Dodrio,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+86,Seel,Raw Cod,often,1,,yes,minecraft:cod
+86,Seel,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+86,Seel,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+87,Dewgong,Raw Cod,often,2,,yes,minecraft:cod
+87,Dewgong,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+87,Dewgong,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+88,Grimer,Slimeball,often,1,,yes,minecraft:slime_ball
+88,Grimer,Black Sludge,sometimes,1,,yes,cobblemon:black_sludge
+88,Grimer,Toxic Orb,sometimes,1,,yes,cobblemon:toxic_orb
+89,Muk,Slimeball,often,2,,yes,minecraft:slime_ball
+89,Muk,Black Sludge,sometimes,1,,yes,cobblemon:black_sludge
+89,Muk,Toxic Orb,sometimes,1,,yes,cobblemon:toxic_orb
+90,Shellder,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+90,Shellder,Shell Bell,sometimes,1,,yes,cobblemon:shell_bell
+91,Cloyster,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+91,Cloyster,Shell Bell,sometimes,1,,yes,cobblemon:shell_bell
+92,Gastly,Ghast Tear,sometimes,1,in the Nether,yes,minecraft:ghast_tear
+92,Gastly,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+92,Gastly,Spell Tag,sometimes,1,,yes,cobblemon:spell_tag
+93,Haunter,Ghast Tear,sometimes,1,in the Nether,yes,minecraft:ghast_tear
+93,Haunter,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+93,Haunter,Spell Tag,sometimes,1,,yes,cobblemon:spell_tag
+94,Gengar,Ghast Tear,sometimes,1,in the Nether,yes,minecraft:ghast_tear
+94,Gengar,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+94,Gengar,Spell Tag,sometimes,1,,yes,cobblemon:spell_tag
+95,Onix,Stone,often,3,,yes,minecraft:stone
+95,Onix,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+95,Onix,Lagging Tail,sometimes,1,,yes,cobblemon:lagging_tail
+95,Onix,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+96,Drowzee,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+97,Hypno,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+98,Krabby,King’s Rock,sometimes,1,,yes,cobblemon:kings_rock
+98,Krabby,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+99,Kingler,King’s Rock,sometimes,1,,yes,cobblemon:kings_rock
+99,Kingler,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+100,Voltorb,Gunpowder,often,1,,yes,minecraft:gunpowder
+100,Hisuian Voltorb,Gunpowder,often,1,,yes,minecraft:gunpowder
+100,Hisuian Voltorb,Red Apricorn,often,1,,yes,cobblemon:red_apricorn
+100,Hisuian Voltorb,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+101,Electrode,Gunpowder,often,2,,yes,minecraft:gunpowder
+101,Hisuian Electrode,Gunpowder,often,2,,yes,minecraft:gunpowder
+101,Hisuian Electrode,Red Apricorn,often,2,,yes,cobblemon:red_apricorn
+101,Hisuian Electrode,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+102,Exeggcute,Egg,often,3,,yes,minecraft:egg
+102,Exeggcute,Oval Stone,sometimes,1,,yes,cobblemon:oval_stone
+102,Exeggcute,Psychic Seed,sometimes,1,,yes,cobblemon:psychic_seed
+102,Exeggcute,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+103,Exeggutor,Egg,often,3,,yes,minecraft:egg
+103,Exeggutor,Oval Stone,sometimes,1,,yes,cobblemon:oval_stone
+103,Exeggutor,Psychic Seed,sometimes,1,,yes,cobblemon:psychic_seed
+103,Exeggutor,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+103,Alolan Exeggutor,Grassy Seed,sometimes,1,,yes,cobblemon:grassy_seed
+103,Alolan Exeggutor,Oval Stone,sometimes,1,,yes,cobblemon:oval_stone
+103,Alolan Exeggutor,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+104,Cubone,Bone,often,1,,yes,minecraft:bone
+104,Cubone,Nanab Berry,sometimes,1,,yes,cobblemon:nanab_berry
+105,Marowak,Bone,often,1,,yes,minecraft:bone
+105,Marowak,Nanab Berry,sometimes,1,,yes,cobblemon:nanab_berry
+105,Alolan Marowak,Bone,often,1,,yes,minecraft:bone
+106,Hitmonlee,Black Belt,sometimes,1,,yes,cobblemon:black_belt
+106,Hitmonlee,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+107,Hitmonchan,Black Belt,sometimes,1,,yes,cobblemon:black_belt
+107,Hitmonchan,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+108,Lickitung,Slimeball,often,1,,yes,minecraft:slime_ball
+108,Lickitung,Lagging Tail,sometimes,1,,yes,cobblemon:lagging_tail
+108,Lickitung,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+109,Koffing,Black Sludge,sometimes,1,,yes,cobblemon:black_sludge
+109,Koffing,Smoke Ball,sometimes,1,,yes,cobblemon:smoke_ball
+110,Weezing,Black Sludge,sometimes,1,,yes,cobblemon:black_sludge
+110,Weezing,Smoke Ball,sometimes,1,,yes,cobblemon:smoke_ball
+110,Galarian Weezing,Black Sludge,sometimes,1,,yes,cobblemon:black_sludge
+110,Galarian Weezing,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+110,Galarian Weezing,Smoke Ball,sometimes,1,,yes,cobblemon:smoke_ball
+111,Rhyhorn,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+111,Rhyhorn,Protector,sometimes,1,,yes,cobblemon:protector
+112,Rhydon,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+112,Rhydon,Protector,sometimes,1,,yes,cobblemon:protector
+113,Chansey,Egg,sometimes,1,,yes,minecraft:egg
+113,Chansey,Lucky Egg,sometimes,1,,yes,cobblemon:lucky_egg
+113,Chansey,Oval Stone,sometimes,1,,yes,cobblemon:oval_stone
+114,Tangela,Vines,often,1,,yes,minecraft:vine
+114,Tangela,Big Root,sometimes,1,,yes,cobblemon:big_root
+115,Kangaskhan,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+116,Horsea,Ink Sac,often,1,,yes,minecraft:ink_sac
+116,Horsea,Prismarine Shard,often,1,,yes,minecraft:prismarine_shard
+116,Horsea,Dragon Scale,sometimes,1,,yes,cobblemon:dragon_scale
+117,Seadra,Ink Sac,often,2,,yes,minecraft:ink_sac
+117,Seadra,Prismarine Shard,often,2,,yes,minecraft:prismarine_shard
+117,Seadra,Dragon Scale,sometimes,1,,yes,cobblemon:dragon_scale
+118,Goldeen,Raw Salmon,often,1,,yes,minecraft:salmon
+118,Goldeen,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+118,Goldeen,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+118,Goldeen,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+119,Seaking,Raw Salmon,often,1,,yes,minecraft:salmon
+119,Seaking,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+119,Seaking,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+119,Seaking,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+122,Mr. Mime,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+122,Mr. Mime,Light Clay,sometimes,1,,yes,cobblemon:light_clay
+122,Galarian Mr. Mime,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+123,Scyther,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+124,Jynx,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+125,Electabuzz,Redstone Dust,often,2,,yes,minecraft:redstone
+125,Electabuzz,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+125,Electabuzz,Electirizer,sometimes,1,,yes,cobblemon:electirizer
+126,Magmar,Blaze Powder,sometimes,1,,yes,minecraft:blaze_powder
+126,Magmar,Magmarizer,sometimes,1,,yes,cobblemon:magmarizer
+126,Magmar,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+127,Pinsir,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+128,Tauros,Leather,often,2,,yes,minecraft:leather
+128,Tauros,Raw Beef,often,3,,yes,minecraft:beef
+129,Magikarp,Raw Salmon,often,1,,yes,minecraft:salmon
+129,Magikarp,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+129,Magikarp,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+130,Gyarados,Raw Salmon,often,1,,yes,minecraft:salmon
+130,Gyarados,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+130,Gyarados,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+131,Lapras,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+131,Lapras,Heart of the Sea,sometimes,1,,yes,minecraft:heart_of_the_sea
+131,Lapras,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+131,Lapras,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+132,Ditto,Quick Powder,often,1,,yes,cobblemon:quick_powder
+132,Ditto,Metal Powder,sometimes,1,,yes,cobblemon:metal_powder
+133,Eevee,Eviolite,sometimes,1,,yes,cobblemon:eviolite
+133,Eevee,Silk Scarf,sometimes,1,,yes,cobblemon:silk_scarf
+134,Vaporeon,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+134,Vaporeon,Water Stone,sometimes,1,,yes,cobblemon:water_stone
+135,Jolteon,Magnet,sometimes,1,,yes,cobblemon:magnet
+135,Jolteon,Thunder Stone,sometimes,1,,yes,cobblemon:thunder_stone
+136,Flareon,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+136,Flareon,Fire Stone,sometimes,1,,yes,cobblemon:fire_stone
+138,Omanyte,Nautilus Shell,often,1,,yes,minecraft:nautilus_shell
+138,Omanyte,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+139,Omastar,Nautilus Shell,often,1,,yes,minecraft:nautilus_shell
+139,Omastar,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+140,Kabuto,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+140,Kabuto,Razor Claw,sometimes,1,,yes,cobblemon:razor_claw
+141,Kabutops,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+141,Kabutops,Razor Claw,sometimes,1,,yes,cobblemon:razor_claw
+142,Aerodactyl,Bone,often,3,,yes,minecraft:bone
+142,Aerodactyl,Rocky Helmet,sometimes,1,,yes,cobblemon:rocky_helmet
+143,Snorlax,Apple,often,6,,yes,minecraft:apple
+143,Snorlax,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+143,Snorlax,Leftovers,sometimes,1,,yes,cobblemon:leftovers
+144,Articuno,Feather,often,4,,no,minecraft:feather
+144,Articuno,Never-Melt Ice,often,1,,no,cobblemon:never_melt_ice
+144,Articuno,Raw Chicken,often,1,,no,minecraft:chicken
+144,Galarian Articuno,Feather,often,4,,no,minecraft:feather
+144,Galarian Articuno,Raw Chicken,often,1,,no,minecraft:chicken
+144,Galarian Articuno,Twisted Spoon,often,1,,no,cobblemon:twisted_spoon
+145,Zapdos,Feather,often,4,,no,minecraft:feather
+145,Zapdos,Magnet,often,1,,no,cobblemon:magnet
+145,Zapdos,Raw Chicken,often,1,,no,minecraft:chicken
+145,Galarian Zapdos,Feather,often,4,,no,minecraft:feather
+145,Galarian Zapdos,Raw Chicken,often,1,,no,minecraft:chicken
+145,Galarian Zapdos,Razor Claw,often,1,,no,cobblemon:razor_claw
+146,Moltres,Charcoal Stick,often,1,,no,cobblemon:charcoal_stick
+146,Moltres,Cooked Chicken,often,1,,no,minecraft:cooked_chicken
+146,Moltres,Feather,often,4,,no,minecraft:feather
+146,Galarian Moltres,Feather,often,4,,no,minecraft:feather
+146,Galarian Moltres,Raw Chicken,often,1,,no,minecraft:chicken
+146,Galarian Moltres,Sharp Beak,often,1,,no,cobblemon:sharp_beak
+147,Dratini,Dragon’s Breath,often,1,,yes,minecraft:dragon_breath
+147,Dratini,Dragon Fang,sometimes,1,,yes,cobblemon:dragon_fang
+147,Dratini,Dragon Scale,sometimes,1,,yes,cobblemon:dragon_scale
+147,Dratini,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+148,Dragonair,Dragon’s Breath,often,2,,yes,minecraft:dragon_breath
+148,Dragonair,Dragon Fang,sometimes,1,,yes,cobblemon:dragon_fang
+148,Dragonair,Dragon Scale,sometimes,1,,yes,cobblemon:dragon_scale
+148,Dragonair,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+149,Dragonite,Dragon’s Breath,often,3,,yes,minecraft:dragon_breath
+149,Dragonite,Dragon Fang,sometimes,1,,yes,cobblemon:dragon_fang
+149,Dragonite,Dragon Scale,sometimes,1,,yes,cobblemon:dragon_scale
+149,Dragonite,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+150,Mewtwo,Twisted Spoon,often,1,,no,cobblemon:twisted_spoon
+152,Chikorita,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+153,Bayleef,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+154,Meganium,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+155,Cyndaquil,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+156,Quilava,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+157,Typhlosion,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+158,Totodile,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+159,Croconaw,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+160,Feraligatr,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+161,Sentret,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+161,Sentret,Silk Scarf,sometimes,1,,yes,cobblemon:silk_scarf
+162,Furret,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+162,Furret,Silk Scarf,sometimes,1,,yes,cobblemon:silk_scarf
+163,Hoothoot,Feather,often,1,,yes,minecraft:feather
+163,Hoothoot,Raw Chicken,often,1,,yes,minecraft:chicken
+163,Hoothoot,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+163,Hoothoot,Wise Glasses,sometimes,1,,yes,cobblemon:wise_glasses
+164,Noctowl,Feather,often,2,,yes,minecraft:feather
+164,Noctowl,Raw Chicken,often,1,,yes,minecraft:chicken
+164,Noctowl,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+164,Noctowl,Wise Glasses,sometimes,1,,yes,cobblemon:wise_glasses
+165,Ledyba,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+166,Ledian,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+167,Spinarak,Rotten Flesh,often,1,,yes,minecraft:rotten_flesh
+167,Spinarak,Spider Eye,often,1,,yes,minecraft:spider_eye
+167,Spinarak,String,often,1,,yes,minecraft:string
+167,Spinarak,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+168,Ariados,Rotten Flesh,often,2,,yes,minecraft:rotten_flesh
+168,Ariados,Spider Eye,often,2,,yes,minecraft:spider_eye
+168,Ariados,String,often,2,,yes,minecraft:string
+168,Ariados,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+169,Crobat,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+169,Crobat,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+169,Crobat,Razor Fang,sometimes,1,,yes,cobblemon:razor_fang
+170,Chinchou,Prismarine Crystals,often,1,,yes,minecraft:prismarine_crystals
+170,Chinchou,Deep Sea Scale,sometimes,1,,yes,cobblemon:deep_sea_scale
+170,Chinchou,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+171,Lanturn,Prismarine Crystals,often,2,,yes,minecraft:prismarine_crystals
+171,Lanturn,Deep Sea Scale,sometimes,1,,yes,cobblemon:deep_sea_scale
+171,Lanturn,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+172,Pichu,Light Ball,sometimes,1,,yes,cobblemon:light_ball
+172,Pichu,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+172,Pichu,Thunder Stone,sometimes,1,,yes,cobblemon:thunder_stone
+173,Cleffa,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+173,Cleffa,Fairy Feather,sometimes,1,,yes,cobblemon:fairy_feather
+173,Cleffa,Moon Stone,sometimes,1,,yes,cobblemon:moon_stone
+174,Igglybuff,Air Balloon,sometimes,1,,yes,cobblemon:air_balloon
+174,Igglybuff,Moon Stone,sometimes,1,,yes,cobblemon:moon_stone
+174,Igglybuff,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+175,Togepi,Fairy Feather,sometimes,1,,yes,cobblemon:fairy_feather
+175,Togepi,Lucky Egg,sometimes,1,,yes,cobblemon:lucky_egg
+175,Togepi,Shiny Stone,sometimes,1,,yes,cobblemon:shiny_stone
+176,Togetic,Fairy Feather,sometimes,1,,yes,cobblemon:fairy_feather
+176,Togetic,Lucky Egg,sometimes,1,,yes,cobblemon:lucky_egg
+176,Togetic,Shiny Stone,sometimes,1,,yes,cobblemon:shiny_stone
+177,Natu,Feather,often,1,,yes,minecraft:feather
+177,Natu,Raw Chicken,often,1,,yes,minecraft:chicken
+177,Natu,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+177,Natu,Wise Glasses,sometimes,1,,yes,cobblemon:wise_glasses
+178,Xatu,Feather,often,2,,yes,minecraft:feather
+178,Xatu,Raw Chicken,often,1,,yes,minecraft:chicken
+178,Xatu,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+178,Xatu,Wise Glasses,sometimes,1,,yes,cobblemon:wise_glasses
+179,Mareep,Raw Mutton,often,2,,yes,minecraft:mutton
+179,Mareep,White Wool,often,2,,yes,minecraft:white_wool
+179,Mareep,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+180,Flaaffy,Raw Mutton,often,3,,yes,minecraft:mutton
+180,Flaaffy,White Wool,often,1,,yes,minecraft:white_wool
+180,Flaaffy,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+181,Ampharos,Raw Mutton,often,4,,yes,minecraft:mutton
+181,Ampharos,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+182,Bellossom,Absorb Bulb,sometimes,1,,yes,cobblemon:absorb_bulb
+182,Bellossom,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+183,Marill,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+184,Azumarill,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+185,Sudowoodo,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+185,Sudowoodo,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+186,Politoed,Verdant Froglight,often,1,,yes,minecraft:verdant_froglight
+186,Politoed,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+186,Politoed,King’s Rock,sometimes,1,,yes,cobblemon:kings_rock
+187,Hoppip,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+188,Skiploom,Dandelion,often,1,,yes,minecraft:dandelion
+188,Skiploom,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+189,Jumpluff,White Wool,often,3,,yes,minecraft:white_wool
+189,Jumpluff,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+190,Aipom,Nanab Berry,sometimes,1,,yes,cobblemon:nanab_berry
+191,Sunkern,Wheat Seeds,often,1,,yes,minecraft:wheat_seeds
+191,Sunkern,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+192,Sunflora,Sunflower,often,1,,yes,minecraft:sunflower
+192,Sunflora,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+193,Yanma,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+193,Yanma,Wide Lens,sometimes,1,,yes,cobblemon:wide_lens
+194,Wooper,Clay Ball,often,1,,yes,minecraft:clay_ball
+194,Wooper,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+194,Paldean Wooper,Clay Ball,often,1,,yes,minecraft:clay_ball
+194,Paldean Wooper,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+195,Quagsire,Clay Ball,often,2,,yes,minecraft:clay_ball
+195,Quagsire,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+196,Espeon,Sun Stone,sometimes,1,,yes,cobblemon:sun_stone
+196,Espeon,Twisted Spoon,sometimes,1,,yes,cobblemon:twisted_spoon
+197,Umbreon,Black Glasses,sometimes,1,,yes,cobblemon:black_glasses
+197,Umbreon,Moon Stone,sometimes,1,,yes,cobblemon:moon_stone
+198,Murkrow,Feather,often,1,,yes,minecraft:feather
+198,Murkrow,Raw Chicken,often,1,,yes,minecraft:chicken
+198,Murkrow,Bluk Berry,sometimes,1,,yes,cobblemon:bluk_berry
+199,Slowking,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+199,Slowking,King’s Rock,sometimes,1,,yes,cobblemon:kings_rock
+199,Slowking,Lagging Tail,sometimes,1,,yes,cobblemon:lagging_tail
+199,Galarian Slowking,Galarica Nuts,often,3,,yes,cobblemon:galarica_nuts
+199,Galarian Slowking,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+200,Misdreavus,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+200,Misdreavus,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+200,Misdreavus,Spell Tag,sometimes,1,,yes,cobblemon:spell_tag
+201,Unown,Ender Pearl,often,1,,yes,minecraft:ender_pearl
+202,Wobbuffet,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+203,Girafarig,Leather,often,1,,yes,minecraft:leather
+203,Girafarig,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+203,Girafarig,Razor Fang,sometimes,1,,yes,cobblemon:razor_fang
+204,Pineco,String,often,1,,yes,minecraft:string
+204,Pineco,Iron Ball,sometimes,1,,yes,cobblemon:iron_ball
+204,Pineco,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+205,Forretress,String,often,2,,yes,minecraft:string
+205,Forretress,Iron Ball,sometimes,1,,yes,cobblemon:iron_ball
+205,Forretress,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+206,Dunsparce,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+206,Dunsparce,Rocky Helmet,sometimes,1,,yes,cobblemon:rocky_helmet
+207,Gligar,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+207,Gligar,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+207,Gligar,Razor Fang,sometimes,1,,yes,cobblemon:razor_fang
+207,Gligar,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+208,Steelix,Raw Iron,often,4,,yes,minecraft:raw_iron
+208,Steelix,Lagging Tail,sometimes,1,,yes,cobblemon:lagging_tail
+208,Steelix,Metal Coat,sometimes,1,,yes,cobblemon:metal_coat
+208,Steelix,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+209,Snubbull,Bone,often,1,,yes,minecraft:bone
+209,Snubbull,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+210,Granbull,Bone,often,2,,yes,minecraft:bone
+210,Granbull,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+211,Qwilfish,Prismarine Shard,often,1,,yes,minecraft:prismarine_shard
+211,Qwilfish,Pufferfish,often,1,,yes,minecraft:pufferfish
+211,Qwilfish,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+212,Scizor,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+213,Shuckle,Berry Juice,often,1,,yes,cobblemon:berry_juice
+213,Shuckle,Luminous Moss,sometimes,1,,yes,cobblemon:luminous_moss
+214,Heracross,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+215,Sneasel,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+215,Sneasel,Grip Claw,sometimes,1,,yes,cobblemon:grip_claw
+215,Sneasel,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+215,Sneasel,Razor Claw,sometimes,1,,yes,cobblemon:razor_claw
+215,Hisuian Sneasel,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+215,Hisuian Sneasel,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+215,Hisuian Sneasel,Razor Claw,sometimes,1,,yes,cobblemon:razor_claw
+216,Teddiursa,Sweet Berries,often,3,,yes,minecraft:sweet_berries
+216,Teddiursa,Honey Bottle,sometimes,1,,yes,minecraft:honey_bottle
+216,Teddiursa,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+216,Teddiursa,Peat Block,sometimes,1,,yes,cobblemon:peat_block
+217,Ursaring,Sweet Berries,often,4,,yes,minecraft:sweet_berries
+217,Ursaring,Honey Bottle,sometimes,1,,yes,minecraft:honey_bottle
+217,Ursaring,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+217,Ursaring,Peat Block,sometimes,1,,yes,cobblemon:peat_block
+218,Slugma,Magma Cream,often,1,,yes,minecraft:magma_cream
+218,Slugma,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+219,Magcargo,Basalt,often,1,,yes,minecraft:basalt
+219,Magcargo,Magma Cream,often,2,,yes,minecraft:magma_cream
+219,Magcargo,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+220,Swinub,Brown Wool,often,1,,yes,minecraft:brown_wool
+220,Swinub,Raw Porkchop,often,1,,yes,minecraft:porkchop
+220,Swinub,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+220,Swinub,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+221,Piloswine,Brown Wool,often,2,,yes,minecraft:brown_wool
+221,Piloswine,Raw Porkchop,often,2,,yes,minecraft:porkchop
+221,Piloswine,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+221,Piloswine,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+222,Corsola,Luminous Moss,sometimes,1,,yes,cobblemon:luminous_moss
+222,Corsola,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+222,Galarian Corsola,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+223,Remoraid,Raw Cod,often,1,,yes,minecraft:cod
+223,Remoraid,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+223,Remoraid,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+224,Octillery,Ink Sac,often,3,,yes,minecraft:ink_sac
+224,Octillery,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+225,Delibird,Feather,often,2,,yes,minecraft:feather
+225,Delibird,Raw Chicken,often,1,,yes,minecraft:chicken
+225,Delibird,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+226,Mantine,Raw Cod,often,2,,yes,minecraft:cod
+226,Mantine,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+227,Skarmory,Metal Coat,sometimes,1,,yes,cobblemon:metal_coat
+227,Skarmory,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+227,Skarmory,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+228,Houndour,Bone,often,1,,yes,minecraft:bone
+228,Houndour,Rotten Flesh,often,1,,yes,minecraft:rotten_flesh
+228,Houndour,Blaze Powder,sometimes,1,,yes,minecraft:blaze_powder
+228,Houndour,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+229,Houndoom,Bone,often,2,,yes,minecraft:bone
+229,Houndoom,Rotten Flesh,often,2,,yes,minecraft:rotten_flesh
+229,Houndoom,Blaze Powder,sometimes,1,,yes,minecraft:blaze_powder
+229,Houndoom,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+230,Kingdra,Ink Sac,often,3,,yes,minecraft:ink_sac
+230,Kingdra,Prismarine Shard,often,3,,yes,minecraft:prismarine_shard
+230,Kingdra,Dragon Scale,sometimes,1,,yes,cobblemon:dragon_scale
+231,Phanpy,Clay Ball,often,1,,yes,minecraft:clay_ball
+231,Phanpy,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+232,Donphan,Clay Ball,often,2,,yes,minecraft:clay_ball
+232,Donphan,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+232,Donphan,Protector,sometimes,1,,yes,cobblemon:protector
+233,Porygon2,Upgrade,sometimes,1,,yes,cobblemon:upgrade
+234,Stantler,Leather,often,1,,yes,minecraft:leather
+234,Stantler,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+236,Tyrogue,Black Belt,sometimes,1,,yes,cobblemon:black_belt
+236,Tyrogue,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+237,Hitmontop,Black Belt,sometimes,1,,yes,cobblemon:black_belt
+237,Hitmontop,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+238,Smoochum,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+239,Elekid,Redstone Dust,often,1,,yes,minecraft:redstone
+239,Elekid,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+239,Elekid,Electirizer,sometimes,1,,yes,cobblemon:electirizer
+240,Magby,Blaze Powder,sometimes,1,,yes,minecraft:blaze_powder
+240,Magby,Magmarizer,sometimes,1,,yes,cobblemon:magmarizer
+240,Magby,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+241,Miltank,Leather,often,2,,yes,minecraft:leather
+241,Miltank,Raw Beef,often,3,,yes,minecraft:beef
+241,Miltank,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+242,Blissey,Egg,sometimes,1,,yes,minecraft:egg
+242,Blissey,Lucky Egg,sometimes,1,,yes,cobblemon:lucky_egg
+242,Blissey,Oval Stone,sometimes,1,,yes,cobblemon:oval_stone
+246,Larvitar,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+246,Larvitar,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+247,Pupitar,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+247,Pupitar,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+248,Tyranitar,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+248,Tyranitar,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+249,Lugia,Feather,often,4,,no,minecraft:feather
+250,Ho-Oh,Feather,often,4,,no,minecraft:feather
+252,Treecko,Stick,often,1,,yes,minecraft:stick
+252,Treecko,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+253,Grovyle,Stick,often,2,,yes,minecraft:stick
+253,Grovyle,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+254,Sceptile,Stick,often,3,,yes,minecraft:stick
+254,Sceptile,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+255,Torchic,Feather,often,1,,yes,minecraft:feather
+255,Torchic,Raw Chicken,often,1,,yes,minecraft:chicken
+255,Torchic,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+256,Combusken,Feather,often,2,,yes,minecraft:feather
+256,Combusken,Raw Chicken,often,1,,yes,minecraft:chicken
+256,Combusken,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+257,Blaziken,Feather,often,3,,yes,minecraft:feather
+257,Blaziken,Raw Chicken,often,1,,yes,minecraft:chicken
+257,Blaziken,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+258,Mudkip,Clay Ball,often,1,,yes,minecraft:clay_ball
+258,Mudkip,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+259,Marshtomp,Clay Ball,often,2,,yes,minecraft:clay_ball
+259,Marshtomp,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+260,Swampert,Clay Ball,often,3,,yes,minecraft:clay_ball
+260,Swampert,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+261,Poochyena,Bone,often,1,,yes,minecraft:bone
+261,Poochyena,Rotten Flesh,often,1,,yes,minecraft:rotten_flesh
+261,Poochyena,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+262,Mightyena,Bone,often,2,,yes,minecraft:bone
+262,Mightyena,Rotten Flesh,often,2,,yes,minecraft:rotten_flesh
+262,Mightyena,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+263,Zigzagoon,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+263,Galarian Zigzagoon,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+264,Linoone,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+264,Galarian Linoone,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+265,Wurmple,String,often,1,,yes,minecraft:string
+265,Wurmple,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+266,Silcoon,String,often,2,,yes,minecraft:string
+266,Silcoon,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+267,Beautifly,Bright Powder,sometimes,1,,yes,cobblemon:bright_powder
+267,Beautifly,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+267,Beautifly,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+268,Cascoon,String,often,2,,yes,minecraft:string
+268,Cascoon,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+269,Dustox,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+269,Dustox,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+269,Dustox,Silver Powder,sometimes,1,,yes,cobblemon:silver_powder
+270,Lotad,Lily Pad,often,1,,yes,minecraft:lily_pad
+270,Lotad,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+270,Lotad,Mental Herb,sometimes,1,,yes,cobblemon:mental_herb
+271,Lombre,Lily Pad,often,2,,yes,minecraft:lily_pad
+271,Lombre,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+271,Lombre,Mental Herb,sometimes,1,,yes,cobblemon:mental_herb
+272,Ludicolo,Lily Pad,often,3,,yes,minecraft:lily_pad
+272,Ludicolo,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+272,Ludicolo,Mental Herb,sometimes,1,,yes,cobblemon:mental_herb
+273,Seedot,Dark Oak Sapling,often,1,,yes,minecraft:dark_oak_sapling
+273,Seedot,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+274,Nuzleaf,Dark Oak Sapling,often,2,,yes,minecraft:dark_oak_sapling
+274,Nuzleaf,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+275,Shiftry,Dark Oak Sapling,often,3,,yes,minecraft:dark_oak_sapling
+275,Shiftry,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+276,Taillow,Feather,often,1,,yes,minecraft:feather
+276,Taillow,Raw Chicken,often,1,,yes,minecraft:chicken
+276,Taillow,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+277,Swellow,Feather,often,2,,yes,minecraft:feather
+277,Swellow,Raw Chicken,often,1,,yes,minecraft:chicken
+277,Swellow,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+277,Swellow,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+278,Wingull,Feather,often,1,,yes,minecraft:feather
+278,Wingull,Raw Chicken,often,1,,yes,minecraft:chicken
+278,Wingull,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+279,Pelipper,Feather,often,2,,yes,minecraft:feather
+279,Pelipper,Raw Chicken,often,1,,yes,minecraft:chicken
+279,Pelipper,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+280,Ralts,Ender Pearl,often,1,,yes,minecraft:ender_pearl
+280,Ralts,Dawn Stone,sometimes,1,,yes,cobblemon:dawn_stone
+280,Ralts,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+280,Ralts,Twisted Spoon,sometimes,1,,yes,cobblemon:twisted_spoon
+281,Kirlia,Ender Pearl,often,2,,yes,minecraft:ender_pearl
+281,Kirlia,Dawn Stone,sometimes,1,,yes,cobblemon:dawn_stone
+281,Kirlia,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+281,Kirlia,Twisted Spoon,sometimes,1,,yes,cobblemon:twisted_spoon
+282,Gardevoir,Ender Pearl,often,3,,yes,minecraft:ender_pearl
+282,Gardevoir,Dawn Stone,sometimes,1,,yes,cobblemon:dawn_stone
+282,Gardevoir,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+282,Gardevoir,Twisted Spoon,sometimes,1,,yes,cobblemon:twisted_spoon
+283,Surskit,Honey Bottle,often,1,,yes,minecraft:honey_bottle
+283,Surskit,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+284,Masquerain,Silver Powder,sometimes,1,,yes,cobblemon:silver_powder
+284,Masquerain,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+285,Shroomish,Brown Mushroom,often,1,,yes,minecraft:brown_mushroom
+285,Shroomish,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+286,Breloom,Brown Mushroom,often,2,,yes,minecraft:brown_mushroom
+286,Breloom,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+287,Slakoth,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+288,Vigoroth,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+289,Slaking,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+290,Nincada,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+291,Ninjask,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+292,Shedinja,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+293,Whismur,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+293,Whismur,Throat Spray,sometimes,1,,yes,cobblemon:throat_spray
+294,Loudred,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+294,Loudred,Throat Spray,sometimes,1,,yes,cobblemon:throat_spray
+295,Exploud,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+295,Exploud,Throat Spray,sometimes,1,,yes,cobblemon:throat_spray
+296,Makuhita,Black Belt,sometimes,1,,yes,cobblemon:black_belt
+296,Makuhita,King’s Rock,sometimes,1,,yes,cobblemon:kings_rock
+296,Makuhita,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+297,Hariyama,Black Belt,sometimes,1,,yes,cobblemon:black_belt
+297,Hariyama,King’s Rock,sometimes,1,,yes,cobblemon:kings_rock
+297,Hariyama,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+298,Azurill,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+299,Nosepass,Flint,often,1,,yes,minecraft:flint
+299,Nosepass,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+299,Nosepass,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+299,Nosepass,Magnet,sometimes,1,,yes,cobblemon:magnet
+300,Skitty,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+300,Skitty,Silk Scarf,sometimes,1,,yes,cobblemon:silk_scarf
+301,Delcatty,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+301,Delcatty,Silk Scarf,sometimes,1,,yes,cobblemon:silk_scarf
+302,Sableye,Amethyst Shard,often,2,,yes,minecraft:amethyst_shard
+302,Sableye,Diamond,sometimes,1,,yes,minecraft:diamond
+302,Sableye,Emerald,sometimes,1,,yes,minecraft:emerald
+302,Sableye,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+302,Sableye,Wide Lens,sometimes,1,,yes,cobblemon:wide_lens
+303,Mawile,Iron Ball,sometimes,1,,yes,cobblemon:iron_ball
+303,Mawile,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+303,Mawile,Razor Fang,sometimes,1,,yes,cobblemon:razor_fang
+304,Aron,Raw Iron,often,1,,yes,minecraft:raw_iron
+304,Aron,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+304,Aron,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+305,Lairon,Raw Iron,often,2,,yes,minecraft:raw_iron
+305,Lairon,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+305,Lairon,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+306,Aggron,Raw Iron,often,3,,yes,minecraft:raw_iron
+306,Aggron,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+306,Aggron,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+307,Meditite,Black Belt,sometimes,1,,yes,cobblemon:black_belt
+307,Meditite,Nanab Berry,sometimes,1,,yes,cobblemon:nanab_berry
+307,Meditite,Wise Glasses,sometimes,1,,yes,cobblemon:wise_glasses
+308,Medicham,Black Belt,sometimes,1,,yes,cobblemon:black_belt
+308,Medicham,Nanab Berry,sometimes,1,,yes,cobblemon:nanab_berry
+308,Medicham,Wise Glasses,sometimes,1,,yes,cobblemon:wise_glasses
+309,Electrike,Bone,often,1,,yes,minecraft:bone
+309,Electrike,Rotten Flesh,often,1,,yes,minecraft:rotten_flesh
+309,Electrike,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+310,Manectric,Bone,often,2,,yes,minecraft:bone
+310,Manectric,Rotten Flesh,often,2,,yes,minecraft:rotten_flesh
+310,Manectric,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+311,Plusle,Cell Battery,sometimes,1,,yes,cobblemon:cell_battery
+311,Plusle,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+311,Plusle,Magnet,sometimes,1,,yes,cobblemon:magnet
+312,Minun,Cell Battery,sometimes,1,,yes,cobblemon:cell_battery
+312,Minun,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+312,Minun,Magnet,sometimes,1,,yes,cobblemon:magnet
+313,Volbeat,Bright Powder,sometimes,1,,yes,cobblemon:bright_powder
+313,Volbeat,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+314,Illumise,Bluk Berry,sometimes,1,,yes,cobblemon:bluk_berry
+314,Illumise,Bright Powder,sometimes,1,,yes,cobblemon:bright_powder
+315,Roselia,Rose Bush,often,1,,yes,minecraft:rose_bush
+315,Roselia,Absorb Bulb,sometimes,1,,yes,cobblemon:absorb_bulb
+315,Roselia,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+315,Roselia,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+318,Carvanha,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+318,Carvanha,Deep Sea Tooth,sometimes,1,,yes,cobblemon:deep_sea_tooth
+319,Sharpedo,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+319,Sharpedo,Deep Sea Tooth,sometimes,1,,yes,cobblemon:deep_sea_tooth
+320,Wailmer,Bone Block,often,1,,yes,minecraft:bone_block
+320,Wailmer,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+321,Wailord,Bone Block,often,2,,yes,minecraft:bone_block
+321,Wailord,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+322,Numel,Magma Cream,sometimes,1,,yes,minecraft:magma_cream
+322,Numel,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+323,Camerupt,Magma Cream,sometimes,1,,yes,minecraft:magma_cream
+323,Camerupt,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+324,Torkoal,Coal,often,2,,yes,minecraft:coal
+324,Torkoal,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+324,Torkoal,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+324,Torkoal,Smoke Ball,sometimes,1,,yes,cobblemon:smoke_ball
+325,Spoink,Ender Pearl,often,1,,yes,minecraft:ender_pearl
+325,Spoink,Raw Porkchop,often,2,,yes,minecraft:porkchop
+325,Spoink,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+326,Grumpig,Ender Pearl,often,2,,yes,minecraft:ender_pearl
+326,Grumpig,Raw Porkchop,often,3,,yes,minecraft:porkchop
+326,Grumpig,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+327,Spinda,Bamboo,often,2,,yes,minecraft:bamboo
+327,Spinda,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+328,Trapinch,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+328,Trapinch,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+329,Vibrava,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+329,Vibrava,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+330,Flygon,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+330,Flygon,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+331,Cacnea,Cactus,often,1,,yes,minecraft:cactus
+331,Cacnea,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+331,Cacnea,Sticky Barb,sometimes,1,,yes,cobblemon:sticky_barb
+331,Cacnea,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+332,Cacturne,Cactus,often,2,,yes,minecraft:cactus
+332,Cacturne,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+332,Cacturne,Sticky Barb,sometimes,1,,yes,cobblemon:sticky_barb
+332,Cacturne,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+333,Swablu,Raw Chicken,often,1,,yes,minecraft:chicken
+333,Swablu,White Wool,often,1,,yes,minecraft:white_wool
+333,Swablu,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+334,Altaria,Raw Chicken,often,1,,yes,minecraft:chicken
+334,Altaria,White Wool,often,2,,yes,minecraft:white_wool
+334,Altaria,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+335,Zangoose,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+335,Zangoose,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+335,Zangoose,Razor Claw,sometimes,1,,yes,cobblemon:razor_claw
+336,Seviper,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+336,Seviper,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+336,Seviper,Razor Fang,sometimes,1,,yes,cobblemon:razor_fang
+336,Seviper,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+337,Lunatone,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+337,Lunatone,Moon Stone,sometimes,1,,yes,cobblemon:moon_stone
+338,Solrock,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+338,Solrock,Sun Stone,sometimes,1,,yes,cobblemon:sun_stone
+339,Barboach,Clay Ball,often,1,,yes,minecraft:clay_ball
+339,Barboach,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+340,Whiscash,Clay Ball,often,2,,yes,minecraft:clay_ball
+340,Whiscash,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+343,Baltoy,Clay Ball,often,1,,yes,minecraft:clay_ball
+343,Baltoy,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+343,Baltoy,Light Clay,sometimes,1,,yes,cobblemon:light_clay
+344,Claydol,Clay Ball,often,2,,yes,minecraft:clay_ball
+344,Claydol,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+344,Claydol,Light Clay,sometimes,1,,yes,cobblemon:light_clay
+345,Lileep,Big Root,sometimes,1,,yes,cobblemon:big_root
+346,Cradily,Big Root,sometimes,1,,yes,cobblemon:big_root
+347,Anorith,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+348,Armaldo,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+349,Feebas,Raw Salmon,often,1,,yes,minecraft:salmon
+349,Feebas,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+349,Feebas,Prism Scale,sometimes,1,,yes,cobblemon:prism_scale
+350,Milotic,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+350,Milotic,Prism Scale,sometimes,1,,yes,cobblemon:prism_scale
+352,Kecleon,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+353,Shuppet,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+353,Shuppet,Spell Tag,sometimes,1,,yes,cobblemon:spell_tag
+354,Banette,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+354,Banette,Spell Tag,sometimes,1,,yes,cobblemon:spell_tag
+355,Duskull,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+355,Duskull,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+355,Duskull,Reaper Cloth,sometimes,1,,yes,cobblemon:reaper_cloth
+356,Dusclops,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+356,Dusclops,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+356,Dusclops,Reaper Cloth,sometimes,1,,yes,cobblemon:reaper_cloth
+357,Tropius,Nanab Berry,often,2,,yes,cobblemon:nanab_berry
+358,Chimecho,Cleanse Tag,sometimes,1,,yes,cobblemon:cleanse_tag
+358,Chimecho,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+358,Chimecho,Soothe Bell,sometimes,1,,yes,cobblemon:soothe_bell
+359,Absol,Life Orb,sometimes,1,,yes,cobblemon:life_orb
+359,Absol,Razor Claw,sometimes,1,,yes,cobblemon:razor_claw
+359,Absol,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+360,Wynaut,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+361,Snorunt,Snowball,often,1,,yes,minecraft:snowball
+361,Snorunt,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+361,Snorunt,Dawn Stone,sometimes,1,,yes,cobblemon:dawn_stone
+361,Snorunt,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+362,Glalie,Snowball,often,2,,yes,minecraft:snowball
+362,Glalie,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+362,Glalie,Dawn Stone,sometimes,1,,yes,cobblemon:dawn_stone
+362,Glalie,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+363,Spheal,Raw Cod,often,1,,yes,minecraft:cod
+363,Spheal,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+364,Sealeo,Raw Cod,often,2,,yes,minecraft:cod
+364,Sealeo,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+365,Walrein,Raw Cod,often,3,,yes,minecraft:cod
+365,Walrein,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+366,Clamperl,Shell Bell,sometimes,1,,yes,cobblemon:shell_bell
+367,Huntail,Deep Sea Tooth,sometimes,1,,yes,cobblemon:deep_sea_tooth
+368,Gorebyss,Deep Sea Scale,sometimes,1,,yes,cobblemon:deep_sea_scale
+369,Relicanth,Deep Sea Scale,sometimes,1,,yes,cobblemon:deep_sea_scale
+369,Relicanth,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+370,Luvdisc,Deep Sea Scale,sometimes,1,,yes,cobblemon:deep_sea_scale
+371,Bagon,Dragon Fang,sometimes,1,,yes,cobblemon:dragon_fang
+371,Bagon,Dragon Scale,sometimes,1,,yes,cobblemon:dragon_scale
+371,Bagon,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+372,Shelgon,Dragon Fang,sometimes,1,,yes,cobblemon:dragon_fang
+372,Shelgon,Dragon Scale,sometimes,1,,yes,cobblemon:dragon_scale
+372,Shelgon,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+373,Salamence,Dragon Fang,sometimes,1,,yes,cobblemon:dragon_fang
+373,Salamence,Dragon Scale,sometimes,1,,yes,cobblemon:dragon_scale
+373,Salamence,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+374,Beldum,Ender Pearl,often,1,,yes,minecraft:ender_pearl
+374,Beldum,Metal Coat,sometimes,1,,yes,cobblemon:metal_coat
+375,Metang,Ender Pearl,often,2,,yes,minecraft:ender_pearl
+375,Metang,Metal Coat,sometimes,1,,yes,cobblemon:metal_coat
+376,Metagross,Ender Pearl,often,3,,yes,minecraft:ender_pearl
+376,Metagross,Metal Coat,sometimes,1,,yes,cobblemon:metal_coat
+377,Regirock,Hard Stone,often,1,,no,cobblemon:hard_stone
+378,Regice,Never-Melt Ice,often,1,,no,cobblemon:never_melt_ice
+379,Registeel,Metal Coat,often,1,,no,cobblemon:metal_coat
+380,Latias,Feather,often,4,,no,minecraft:feather
+381,Latios,Feather,often,4,,no,minecraft:feather
+384,Rayquaza,Dragon’s Breath,often,5,,no,minecraft:dragon_breath
+387,Turtwig,Oak Sapling,often,1,,yes,minecraft:oak_sapling
+387,Turtwig,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+388,Grotle,Sweet Berries,often,4,,yes,minecraft:sweet_berries
+388,Grotle,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+389,Torterra,Apple,often,3,,yes,minecraft:apple
+389,Torterra,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+390,Chimchar,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+391,Monferno,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+392,Infernape,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+393,Piplup,Feather,often,1,,yes,minecraft:feather
+393,Piplup,Raw Chicken,often,1,,yes,minecraft:chicken
+393,Piplup,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+394,Prinplup,Feather,often,2,,yes,minecraft:feather
+394,Prinplup,Raw Chicken,often,1,,yes,minecraft:chicken
+394,Prinplup,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+395,Empoleon,Feather,often,3,,yes,minecraft:feather
+395,Empoleon,Raw Chicken,often,1,,yes,minecraft:chicken
+395,Empoleon,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+396,Starly,Feather,often,1,,yes,minecraft:feather
+396,Starly,Raw Chicken,often,1,,yes,minecraft:chicken
+396,Starly,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+397,Staravia,Feather,often,2,,yes,minecraft:feather
+397,Staravia,Raw Chicken,often,1,,yes,minecraft:chicken
+397,Staravia,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+397,Staravia,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+398,Staraptor,Feather,often,3,,yes,minecraft:feather
+398,Staraptor,Raw Chicken,often,1,,yes,minecraft:chicken
+398,Staraptor,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+398,Staraptor,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+399,Bidoof,Stick,often,1,,yes,minecraft:stick
+399,Bidoof,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+400,Bibarel,Stick,often,2,,yes,minecraft:stick
+400,Bibarel,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+401,Kricketot,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+401,Kricketot,Metronome,sometimes,1,,yes,cobblemon:metronome
+402,Kricketune,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+402,Kricketune,Metronome,sometimes,1,,yes,cobblemon:metronome
+403,Shinx,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+403,Shinx,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+404,Luxio,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+404,Luxio,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+405,Luxray,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+405,Luxray,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+406,Budew,Absorb Bulb,sometimes,1,,yes,cobblemon:absorb_bulb
+406,Budew,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+406,Budew,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+407,Roserade,Rose Bush,often,2,,yes,minecraft:rose_bush
+407,Roserade,Absorb Bulb,sometimes,1,,yes,cobblemon:absorb_bulb
+407,Roserade,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+407,Roserade,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+408,Cranidos,Bone,often,1,,yes,minecraft:bone
+409,Rampardos,Bone,often,2,,yes,minecraft:bone
+410,Shieldon,Bone,often,1,,yes,minecraft:bone
+411,Bastiodon,Bone,often,2,,yes,minecraft:bone
+412,Burmy,String,often,1,,yes,minecraft:string
+412,Burmy,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+413,Wormadam,String,often,2,,yes,minecraft:string
+413,Wormadam,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+413,Wormadam (Sandy Cloak),Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+413,Wormadam (Trash Cloak),Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+414,Mothim,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+414,Mothim,Silver Powder,sometimes,1,,yes,cobblemon:silver_powder
+415,Combee,Honey Bottle,often,1,,yes,minecraft:honey_bottle
+415,Combee,Honeycomb,often,1,,yes,minecraft:honeycomb
+415,Combee,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+415,Combee,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+416,Vespiquen,Honey Bottle,often,3,,yes,minecraft:honey_bottle
+416,Vespiquen,Honeycomb,often,3,,yes,minecraft:honeycomb
+416,Vespiquen,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+416,Vespiquen,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+417,Pachirisu,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+418,Buizel,Raw Salmon,often,1,,yes,minecraft:salmon
+418,Buizel,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+419,Floatzel,Raw Salmon,often,2,,yes,minecraft:salmon
+419,Floatzel,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+420,Cherubi,Sweet Berries,often,3,,yes,minecraft:sweet_berries
+420,Cherubi,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+420,Cherubi,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+421,Cherrim,Sweet Berries,often,4,,yes,minecraft:sweet_berries
+421,Cherrim,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+421,Cherrim,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+422,Shellos,Clay Ball,often,1,,yes,minecraft:clay_ball
+422,Shellos,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+423,Gastrodon,Clay Ball,often,2,,yes,minecraft:clay_ball
+423,Gastrodon,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+424,Ambipom,Nanab Berry,sometimes,1,,yes,cobblemon:nanab_berry
+425,Drifloon,Air Balloon,sometimes,1,,yes,cobblemon:air_balloon
+425,Drifloon,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+425,Drifloon,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+426,Drifblim,Air Balloon,sometimes,1,,yes,cobblemon:air_balloon
+426,Drifblim,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+426,Drifblim,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+427,Buneary,Rabbit Hide,often,1,,yes,minecraft:rabbit_hide
+427,Buneary,Raw Rabbit,often,1,,yes,minecraft:rabbit
+427,Buneary,Carrot,sometimes,1,,yes,minecraft:carrot
+427,Buneary,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+427,Buneary,Rabbit’s Foot,sometimes,1,,yes,minecraft:rabbit_foot
+428,Lopunny,Rabbit Hide,often,2,,yes,minecraft:rabbit_hide
+428,Lopunny,Raw Rabbit,often,1,,yes,minecraft:rabbit
+428,Lopunny,Carrot,sometimes,1,,yes,minecraft:carrot
+428,Lopunny,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+428,Lopunny,Rabbit’s Foot,sometimes,1,,yes,minecraft:rabbit_foot
+429,Mismagius,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+429,Mismagius,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+429,Mismagius,Spell Tag,sometimes,1,,yes,cobblemon:spell_tag
+430,Honchkrow,Feather,often,3,,yes,minecraft:feather
+430,Honchkrow,Raw Chicken,often,1,,yes,minecraft:chicken
+430,Honchkrow,Bluk Berry,sometimes,1,,yes,cobblemon:bluk_berry
+431,Glameow,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+432,Purugly,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+433,Chingling,Cleanse Tag,sometimes,1,,yes,cobblemon:cleanse_tag
+433,Chingling,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+433,Chingling,Soothe Bell,sometimes,1,,yes,cobblemon:soothe_bell
+434,Stunky,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+435,Skuntank,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+436,Bronzor,Raw Iron,often,1,,yes,minecraft:raw_iron
+436,Bronzor,Light Clay,sometimes,1,,yes,cobblemon:light_clay
+436,Bronzor,Mental Herb,sometimes,1,,yes,cobblemon:mental_herb
+436,Bronzor,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+437,Bronzong,Raw Iron,often,2,,yes,minecraft:raw_iron
+437,Bronzong,Light Clay,sometimes,1,,yes,cobblemon:light_clay
+437,Bronzong,Mental Herb,sometimes,1,,yes,cobblemon:mental_herb
+437,Bronzong,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+438,Bonsly,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+438,Bonsly,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+439,Mime Jr.,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+439,Mime Jr.,Light Clay,sometimes,1,,yes,cobblemon:light_clay
+440,Happiny,Oval Stone,sometimes,1,,yes,cobblemon:oval_stone
+441,Chatot,Feather,often,2,,yes,minecraft:feather
+441,Chatot,Raw Chicken,often,1,,yes,minecraft:chicken
+441,Chatot,Metronome,sometimes,1,,yes,cobblemon:metronome
+441,Chatot,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+442,Spiritomb,Smoke Ball,sometimes,1,,yes,cobblemon:smoke_ball
+442,Spiritomb,Spell Tag,sometimes,1,,yes,cobblemon:spell_tag
+443,Gible,Dragon Fang,sometimes,1,,yes,cobblemon:dragon_fang
+443,Gible,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+444,Gabite,Dragon Fang,sometimes,1,,yes,cobblemon:dragon_fang
+444,Gabite,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+445,Garchomp,Dragon Fang,sometimes,1,,yes,cobblemon:dragon_fang
+445,Garchomp,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+446,Munchlax,Apple,often,3,,yes,minecraft:apple
+446,Munchlax,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+446,Munchlax,Leftovers,sometimes,1,,yes,cobblemon:leftovers
+447,Riolu,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+447,Riolu,Expert Belt,sometimes,1,,yes,cobblemon:expert_belt
+448,Lucario,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+448,Lucario,Expert Belt,sometimes,1,,yes,cobblemon:expert_belt
+449,Hippopotas,Sand,often,1,,yes,minecraft:sand
+449,Hippopotas,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+449,Hippopotas,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+450,Hippowdon,Sand,often,2,,yes,minecraft:sand
+450,Hippowdon,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+450,Hippowdon,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+451,Skorupi,Bluk Berry,sometimes,1,,yes,cobblemon:bluk_berry
+451,Skorupi,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+452,Drapion,Bluk Berry,sometimes,1,,yes,cobblemon:bluk_berry
+452,Drapion,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+453,Croagunk,Black Sludge,sometimes,1,,yes,cobblemon:black_sludge
+453,Croagunk,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+454,Toxicroak,Black Sludge,sometimes,1,,yes,cobblemon:black_sludge
+454,Toxicroak,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+455,Carnivine,Big Root,sometimes,1,,yes,cobblemon:big_root
+455,Carnivine,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+455,Carnivine,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+456,Finneon,Raw Cod,often,1,,yes,minecraft:cod
+456,Finneon,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+456,Finneon,Prism Scale,sometimes,1,,yes,cobblemon:prism_scale
+456,Finneon,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+457,Lumineon,Raw Cod,often,1,,yes,minecraft:cod
+457,Lumineon,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+457,Lumineon,Prism Scale,sometimes,1,,yes,cobblemon:prism_scale
+457,Lumineon,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+458,Mantyke,Raw Cod,often,1,,yes,minecraft:cod
+458,Mantyke,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+459,Snover,Snowball,often,1,,yes,minecraft:snowball
+459,Snover,Sweet Berries,often,3,,yes,minecraft:sweet_berries
+459,Snover,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+459,Snover,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+460,Abomasnow,Snowball,often,2,,yes,minecraft:snowball
+460,Abomasnow,Sweet Berries,often,4,,yes,minecraft:sweet_berries
+460,Abomasnow,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+460,Abomasnow,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+461,Weavile,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+461,Weavile,Grip Claw,sometimes,1,,yes,cobblemon:grip_claw
+461,Weavile,Quick Claw,sometimes,1,,yes,cobblemon:quick_claw
+461,Weavile,Razor Claw,sometimes,1,,yes,cobblemon:razor_claw
+462,Magnezone,Raw Iron,often,3,,yes,minecraft:raw_iron
+462,Magnezone,Magnet,sometimes,1,,yes,cobblemon:magnet
+462,Magnezone,Metal Coat,sometimes,1,,yes,cobblemon:metal_coat
+462,Magnezone,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+463,Lickilicky,Slimeball,often,2,,yes,minecraft:slime_ball
+463,Lickilicky,Lagging Tail,sometimes,1,,yes,cobblemon:lagging_tail
+463,Lickilicky,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+464,Rhyperior,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+464,Rhyperior,Protector,sometimes,1,,yes,cobblemon:protector
+465,Tangrowth,Vines,often,2,,yes,minecraft:vine
+465,Tangrowth,Big Root,sometimes,1,,yes,cobblemon:big_root
+466,Electivire,Redstone Dust,often,3,,yes,minecraft:redstone
+466,Electivire,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+466,Electivire,Electirizer,sometimes,1,,yes,cobblemon:electirizer
+467,Magmortar,Blaze Powder,sometimes,1,,yes,minecraft:blaze_powder
+467,Magmortar,Magmarizer,sometimes,1,,yes,cobblemon:magmarizer
+467,Magmortar,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+468,Togekiss,Fairy Feather,sometimes,1,,yes,cobblemon:fairy_feather
+468,Togekiss,Lucky Egg,sometimes,1,,yes,cobblemon:lucky_egg
+468,Togekiss,Shiny Stone,sometimes,1,,yes,cobblemon:shiny_stone
+469,Yanmega,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+469,Yanmega,Wide Lens,sometimes,1,,yes,cobblemon:wide_lens
+470,Leafeon,Leaf Stone,sometimes,1,,yes,cobblemon:leaf_stone
+470,Leafeon,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+471,Glaceon,Ice Stone,sometimes,1,,yes,cobblemon:ice_stone
+471,Glaceon,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+472,Gliscor,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+472,Gliscor,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+472,Gliscor,Razor Fang,sometimes,1,,yes,cobblemon:razor_fang
+472,Gliscor,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+473,Mamoswine,Brown Wool,often,3,,yes,minecraft:brown_wool
+473,Mamoswine,Raw Porkchop,often,3,,yes,minecraft:porkchop
+473,Mamoswine,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+473,Mamoswine,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+474,Porygon-Z,Dubious Disc,sometimes,1,,yes,cobblemon:dubious_disc
+475,Gallade,Ender Pearl,often,3,,yes,minecraft:ender_pearl
+475,Gallade,Dawn Stone,sometimes,1,,yes,cobblemon:dawn_stone
+475,Gallade,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+475,Gallade,Twisted Spoon,sometimes,1,,yes,cobblemon:twisted_spoon
+476,Probopass,Flint,often,3,,yes,minecraft:flint
+476,Probopass,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+476,Probopass,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+476,Probopass,Magnet,sometimes,1,,yes,cobblemon:magnet
+477,Dusknoir,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+477,Dusknoir,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+477,Dusknoir,Reaper Cloth,sometimes,1,,yes,cobblemon:reaper_cloth
+478,Froslass,Snowball,often,2,,yes,minecraft:snowball
+478,Froslass,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+478,Froslass,Dawn Stone,sometimes,1,,yes,cobblemon:dawn_stone
+478,Froslass,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+479,Fan Rotom,Wind Charge,often,1,,no,minecraft:wind_charge
+479,Fan Rotom,Cell Battery,sometimes,1,,no,cobblemon:cell_battery
+479,Frost Rotom,Ice,often,3,,no,minecraft:ice
+479,Frost Rotom,Cell Battery,sometimes,1,,no,cobblemon:cell_battery
+479,Heat Rotom,Charcoal,often,3,,no,minecraft:charcoal
+479,Heat Rotom,Cell Battery,sometimes,1,,no,cobblemon:cell_battery
+479,Mow Rotom,Short Grass,often,3,,no,minecraft:short_grass
+479,Mow Rotom,Cell Battery,sometimes,1,,no,cobblemon:cell_battery
+479,Wash Rotom,Water Bucket,often,1,,no,minecraft:water_bucket
+479,Wash Rotom,Cell Battery,sometimes,1,,no,cobblemon:cell_battery
+495,Snivy,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+496,Servine,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+497,Serperior,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+498,Tepig,Raw Porkchop,often,2,,yes,minecraft:porkchop
+498,Tepig,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+499,Pignite,Raw Porkchop,often,3,,yes,minecraft:porkchop
+499,Pignite,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+500,Emboar,Raw Porkchop,often,4,,yes,minecraft:porkchop
+500,Emboar,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+501,Oshawott,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+501,Oshawott,Shell Bell,sometimes,1,,yes,cobblemon:shell_bell
+502,Dewott,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+502,Dewott,Shell Bell,sometimes,1,,yes,cobblemon:shell_bell
+503,Samurott,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+503,Samurott,Shell Bell,sometimes,1,,yes,cobblemon:shell_bell
+504,Patrat,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+505,Watchog,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+506,Lillipup,Blue Wool,often,1,,yes,minecraft:blue_wool
+506,Lillipup,Bone,often,1,,yes,minecraft:bone
+506,Lillipup,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+507,Herdier,Blue Wool,often,2,,yes,minecraft:blue_wool
+507,Herdier,Bone,often,2,,yes,minecraft:bone
+507,Herdier,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+508,Stoutland,Blue Wool,often,3,,yes,minecraft:blue_wool
+508,Stoutland,Bone,often,3,,yes,minecraft:bone
+508,Stoutland,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+509,Purrloin,Rotten Flesh,often,1,,yes,minecraft:rotten_flesh
+509,Purrloin,Bluk Berry,sometimes,1,,yes,cobblemon:bluk_berry
+510,Liepard,Rotten Flesh,often,2,,yes,minecraft:rotten_flesh
+510,Liepard,Bluk Berry,sometimes,1,,yes,cobblemon:bluk_berry
+511,Pansage,Leaf Stone,sometimes,1,,yes,cobblemon:leaf_stone
+511,Pansage,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+511,Pansage,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+512,Simisage,Leaf Stone,sometimes,1,,yes,cobblemon:leaf_stone
+512,Simisage,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+512,Simisage,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+513,Pansear,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+513,Pansear,Fire Stone,sometimes,1,,yes,cobblemon:fire_stone
+513,Pansear,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+514,Simisear,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+514,Simisear,Fire Stone,sometimes,1,,yes,cobblemon:fire_stone
+514,Simisear,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+515,Panpour,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+515,Panpour,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+515,Panpour,Water Stone,sometimes,1,,yes,cobblemon:water_stone
+516,Simipour,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+516,Simipour,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+516,Simipour,Water Stone,sometimes,1,,yes,cobblemon:water_stone
+517,Munna,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+518,Musharna,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+519,Pidove,Feather,often,1,,yes,minecraft:feather
+519,Pidove,Raw Chicken,often,1,,yes,minecraft:chicken
+519,Pidove,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+520,Tranquill,Feather,often,2,,yes,minecraft:feather
+520,Tranquill,Raw Chicken,often,1,,yes,minecraft:chicken
+520,Tranquill,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+520,Tranquill,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+521,Unfezant,Feather,often,3,,yes,minecraft:feather
+521,Unfezant,Raw Chicken,often,1,,yes,minecraft:chicken
+521,Unfezant,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+521,Unfezant,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+522,Blitzle,Leather,often,1,,yes,minecraft:leather
+522,Blitzle,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+523,Zebstrika,Leather,often,2,,yes,minecraft:leather
+523,Zebstrika,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+524,Roggenrola,Raw Copper,often,1,,yes,minecraft:raw_copper
+524,Roggenrola,Black Augurite,sometimes,1,,yes,cobblemon:black_augurite
+524,Roggenrola,Everstone,sometimes,1,,yes,cobblemon:everstone
+524,Roggenrola,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+525,Boldore,Raw Copper,often,2,,yes,minecraft:raw_copper
+525,Boldore,Black Augurite,sometimes,1,,yes,cobblemon:black_augurite
+525,Boldore,Everstone,sometimes,1,,yes,cobblemon:everstone
+525,Boldore,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+526,Gigalith,Raw Copper,often,3,,yes,minecraft:raw_copper
+526,Gigalith,Black Augurite,sometimes,1,,yes,cobblemon:black_augurite
+526,Gigalith,Everstone,sometimes,1,,yes,cobblemon:everstone
+526,Gigalith,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+527,Woobat,Light Blue Wool,often,1,,yes,minecraft:light_blue_wool
+527,Woobat,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+528,Swoobat,Light Blue Wool,often,2,,yes,minecraft:light_blue_wool
+528,Swoobat,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+529,Drilbur,Dirt,often,1,,yes,minecraft:dirt
+529,Drilbur,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+529,Drilbur,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+530,Excadrill,Dirt,often,2,,yes,minecraft:dirt
+530,Excadrill,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+530,Excadrill,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+531,Audino,Fairy Feather,sometimes,1,,yes,cobblemon:fairy_feather
+531,Audino,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+532,Timburr,Muscle Band,sometimes,1,,yes,cobblemon:muscle_band
+532,Timburr,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+533,Gurdurr,Muscle Band,sometimes,1,,yes,cobblemon:muscle_band
+533,Gurdurr,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+534,Conkeldurr,Muscle Band,sometimes,1,,yes,cobblemon:muscle_band
+534,Conkeldurr,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+535,Tympole,Clay Ball,often,1,,yes,minecraft:clay_ball
+535,Tympole,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+536,Palpitoad,Clay Ball,often,2,,yes,minecraft:clay_ball
+536,Palpitoad,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+537,Seismitoad,Clay Ball,often,3,,yes,minecraft:clay_ball
+537,Seismitoad,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+538,Throh,Black Belt,sometimes,1,,yes,cobblemon:black_belt
+538,Throh,Expert Belt,sometimes,1,,yes,cobblemon:expert_belt
+538,Throh,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+539,Sawk,Black Belt,sometimes,1,,yes,cobblemon:black_belt
+539,Sawk,Bluk Berry,sometimes,1,,yes,cobblemon:bluk_berry
+539,Sawk,Expert Belt,sometimes,1,,yes,cobblemon:expert_belt
+540,Sewaddle,String,often,1,,yes,minecraft:string
+540,Sewaddle,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+540,Sewaddle,Mental Herb,sometimes,1,,yes,cobblemon:mental_herb
+540,Sewaddle,Revival Herb,sometimes,1,,yes,cobblemon:revival_herb
+541,Swadloon,String,often,2,,yes,minecraft:string
+541,Swadloon,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+541,Swadloon,Mental Herb,sometimes,1,,yes,cobblemon:mental_herb
+541,Swadloon,Revival Herb,sometimes,1,,yes,cobblemon:revival_herb
+542,Leavanny,String,often,3,,yes,minecraft:string
+542,Leavanny,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+542,Leavanny,Mental Herb,sometimes,1,,yes,cobblemon:mental_herb
+542,Leavanny,Revival Herb,sometimes,1,,yes,cobblemon:revival_herb
+543,Venipede,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+543,Venipede,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+544,Whirlipede,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+544,Whirlipede,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+545,Scolipede,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+545,Scolipede,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+546,Cottonee,White Wool,often,1,,yes,minecraft:white_wool
+546,Cottonee,Absorb Bulb,sometimes,1,,yes,cobblemon:absorb_bulb
+546,Cottonee,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+547,Whimsicott,White Wool,often,2,,yes,minecraft:white_wool
+547,Whimsicott,Absorb Bulb,sometimes,1,,yes,cobblemon:absorb_bulb
+547,Whimsicott,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+548,Petilil,Absorb Bulb,sometimes,1,,yes,cobblemon:absorb_bulb
+548,Petilil,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+548,Petilil,Revival Herb,sometimes,1,,yes,cobblemon:revival_herb
+549,Lilligant,Absorb Bulb,sometimes,1,,yes,cobblemon:absorb_bulb
+549,Lilligant,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+549,Lilligant,Revival Herb,sometimes,1,,yes,cobblemon:revival_herb
+549,Hisuian Lilligant,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+549,Hisuian Lilligant,Revival Herb,sometimes,1,,yes,cobblemon:revival_herb
+550,Basculin,Raw Salmon,often,1,,yes,minecraft:salmon
+550,Basculin,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+550,Basculin,Deep Sea Tooth,sometimes,1,,yes,cobblemon:deep_sea_tooth
+551,Sandile,Black Glasses,sometimes,1,,yes,cobblemon:black_glasses
+551,Sandile,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+552,Krokorok,Black Glasses,sometimes,1,,yes,cobblemon:black_glasses
+552,Krokorok,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+553,Krookodile,Black Glasses,sometimes,1,,yes,cobblemon:black_glasses
+553,Krookodile,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+554,Darumaka,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+554,Galarian Darumaka,Ice Stone,sometimes,1,,yes,cobblemon:ice_stone
+554,Galarian Darumaka,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+555,Darmanitan,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+555,Galarian Darmanitan,Ice Stone,sometimes,1,,yes,cobblemon:ice_stone
+555,Galarian Darmanitan,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+556,Maractus,Cactus,often,2,,yes,minecraft:cactus
+556,Maractus,Grassy Seed,sometimes,1,,yes,cobblemon:grassy_seed
+556,Maractus,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+556,Maractus,Sticky Barb,sometimes,1,,yes,cobblemon:sticky_barb
+557,Dwebble,Terracotta,often,1,,yes,minecraft:terracotta
+557,Dwebble,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+558,Crustle,Terracotta,often,2,,yes,minecraft:terracotta
+558,Crustle,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+559,Scraggy,Black Belt,sometimes,1,,yes,cobblemon:black_belt
+559,Scraggy,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+559,Scraggy,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+560,Scrafty,Black Belt,sometimes,1,,yes,cobblemon:black_belt
+560,Scrafty,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+560,Scrafty,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+561,Sigilyph,Ender Pearl,often,1,,yes,minecraft:ender_pearl
+561,Sigilyph,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+561,Sigilyph,Light Clay,sometimes,1,,yes,cobblemon:light_clay
+562,Yamask,Spell Tag,sometimes,1,,yes,cobblemon:spell_tag
+562,Galarian Yamask,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+563,Cofagrigus,Spell Tag,sometimes,1,,yes,cobblemon:spell_tag
+564,Tirtouga,Turtle Scute,often,2,,yes,minecraft:turtle_scute
+565,Carracosta,Turtle Scute,often,3,,yes,minecraft:turtle_scute
+566,Archen,Feather,often,2,,yes,minecraft:feather
+567,Archeops,Feather,often,3,,yes,minecraft:feather
+568,Trubbish,Black Sludge,sometimes,1,,yes,cobblemon:black_sludge
+568,Trubbish,Leftovers,sometimes,1,,yes,cobblemon:leftovers
+568,Trubbish,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+568,Trubbish,Silk Scarf,sometimes,1,,yes,cobblemon:silk_scarf
+569,Garbodor,Black Sludge,sometimes,1,,yes,cobblemon:black_sludge
+569,Garbodor,Leftovers,sometimes,1,,yes,cobblemon:leftovers
+569,Garbodor,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+569,Garbodor,Silk Scarf,sometimes,1,,yes,cobblemon:silk_scarf
+570,Zorua,Sweet Berries,often,3,,yes,minecraft:sweet_berries
+570,Zorua,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+571,Zoroark,Sweet Berries,often,4,,yes,minecraft:sweet_berries
+571,Zoroark,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+571,Hisuian Zoroark,Sweet Berries,often,4,,yes,minecraft:sweet_berries
+571,Hisuian Zoroark,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+572,Minccino,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+572,Minccino,Silk Scarf,sometimes,1,,yes,cobblemon:silk_scarf
+573,Cinccino,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+573,Cinccino,Silk Scarf,sometimes,1,,yes,cobblemon:silk_scarf
+574,Gothita,Ender Pearl,often,1,,yes,minecraft:ender_pearl
+574,Gothita,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+574,Gothita,Twisted Spoon,sometimes,1,,yes,cobblemon:twisted_spoon
+575,Gothorita,Ender Pearl,often,2,,yes,minecraft:ender_pearl
+575,Gothorita,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+575,Gothorita,Twisted Spoon,sometimes,1,,yes,cobblemon:twisted_spoon
+576,Gothitelle,Ender Pearl,often,3,,yes,minecraft:ender_pearl
+576,Gothitelle,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+576,Gothitelle,Twisted Spoon,sometimes,1,,yes,cobblemon:twisted_spoon
+577,Solosis,Slimeball,often,1,,yes,minecraft:slime_ball
+577,Solosis,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+578,Duosion,Slimeball,often,2,,yes,minecraft:slime_ball
+578,Duosion,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+579,Reuniclus,Slimeball,often,3,,yes,minecraft:slime_ball
+579,Reuniclus,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+580,Ducklett,Feather,often,1,,yes,minecraft:feather
+580,Ducklett,Raw Chicken,often,1,,yes,minecraft:chicken
+580,Ducklett,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+581,Swanna,Feather,often,2,,yes,minecraft:feather
+581,Swanna,Raw Chicken,often,1,,yes,minecraft:chicken
+581,Swanna,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+581,Swanna,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+582,Vanillite,Snowball,often,1,,yes,minecraft:snowball
+582,Vanillite,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+582,Vanillite,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+583,Vanillish,Snowball,often,2,,yes,minecraft:snowball
+583,Vanillish,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+583,Vanillish,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+584,Vanilluxe,Snowball,often,3,,yes,minecraft:snowball
+584,Vanilluxe,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+584,Vanilluxe,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+585,Deerling,Leather,often,1,,yes,minecraft:leather
+585,Deerling,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+586,Sawsbuck,Leather,often,2,,yes,minecraft:leather
+586,Sawsbuck,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+587,Emolga,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+588,Karrablast,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+589,Escavalier,Iron Helmet,sometimes,1,,yes,minecraft:iron_helmet
+589,Escavalier,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+590,Foongus,Red Mushroom,often,1,,yes,minecraft:red_mushroom
+590,Foongus,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+591,Amoonguss,Red Mushroom,often,2,,yes,minecraft:red_mushroom
+591,Amoonguss,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+592,Frillish,Glow Ink Sac,often,1,,yes,minecraft:glow_ink_sac
+592,Frillish,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+593,Jellicent,Glow Ink Sac,often,2,,yes,minecraft:glow_ink_sac
+593,Jellicent,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+594,Alomomola,Raw Cod,often,1,,yes,minecraft:cod
+594,Alomomola,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+594,Alomomola,Deep Sea Scale,sometimes,1,,yes,cobblemon:deep_sea_scale
+595,Joltik,Rotten Flesh,often,1,,yes,minecraft:rotten_flesh
+595,Joltik,Spider Eye,often,1,,yes,minecraft:spider_eye
+595,Joltik,String,often,1,,yes,minecraft:string
+595,Joltik,Nanab Berry,sometimes,1,,yes,cobblemon:nanab_berry
+596,Galvantula,Rotten Flesh,often,2,,yes,minecraft:rotten_flesh
+596,Galvantula,Spider Eye,often,2,,yes,minecraft:spider_eye
+596,Galvantula,String,often,2,,yes,minecraft:string
+596,Galvantula,Nanab Berry,sometimes,1,,yes,cobblemon:nanab_berry
+597,Ferroseed,Raw Iron,often,1,,yes,minecraft:raw_iron
+597,Ferroseed,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+597,Ferroseed,Sticky Barb,sometimes,1,,yes,cobblemon:sticky_barb
+598,Ferrothorn,Raw Iron,often,2,,yes,minecraft:raw_iron
+598,Ferrothorn,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+598,Ferrothorn,Sticky Barb,sometimes,1,,yes,cobblemon:sticky_barb
+599,Klink,Raw Iron,often,1,,yes,minecraft:raw_iron
+600,Klang,Raw Iron,often,2,,yes,minecraft:raw_iron
+601,Klinklang,Raw Iron,often,3,,yes,minecraft:raw_iron
+602,Tynamo,Slimeball,often,1,,yes,minecraft:slime_ball
+603,Eelektrik,Slimeball,often,2,,yes,minecraft:slime_ball
+604,Eelektross,Slimeball,often,3,,yes,minecraft:slime_ball
+605,Elgyem,Chorus Fruit,often,1,in the End,yes,minecraft:chorus_fruit
+605,Elgyem,Ender Pearl,often,1,,yes,minecraft:ender_pearl
+605,Elgyem,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+605,Elgyem,Light Clay,sometimes,1,,yes,cobblemon:light_clay
+606,Beheeyem,Chorus Fruit,often,2,in the End,yes,minecraft:chorus_fruit
+606,Beheeyem,Ender Pearl,often,2,,yes,minecraft:ender_pearl
+606,Beheeyem,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+606,Beheeyem,Light Clay,sometimes,1,,yes,cobblemon:light_clay
+607,Litwick,Candle,often,1,,yes,minecraft:candle
+607,Litwick,Dusk Stone,sometimes,1,,yes,cobblemon:dusk_stone
+607,Litwick,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+608,Lampent,Candle,often,1,,yes,minecraft:candle
+608,Lampent,Dusk Stone,sometimes,1,,yes,cobblemon:dusk_stone
+608,Lampent,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+609,Chandelure,Candle,often,3,,yes,minecraft:candle
+609,Chandelure,Dusk Stone,sometimes,1,,yes,cobblemon:dusk_stone
+609,Chandelure,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+610,Axew,Dragon Fang,sometimes,1,,yes,cobblemon:dragon_fang
+610,Axew,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+611,Fraxure,Dragon Fang,sometimes,1,,yes,cobblemon:dragon_fang
+611,Fraxure,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+612,Haxorus,Dragon Fang,sometimes,1,,yes,cobblemon:dragon_fang
+612,Haxorus,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+613,Cubchoo,Raw Cod,often,1,,yes,minecraft:cod
+613,Cubchoo,Snowball,often,1,,yes,minecraft:snowball
+613,Cubchoo,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+614,Beartic,Raw Cod,often,2,,yes,minecraft:cod
+614,Beartic,Snowball,often,2,,yes,minecraft:snowball
+614,Beartic,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+615,Cryogonal,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+615,Cryogonal,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+616,Shelmet,Iron Helmet,sometimes,1,,yes,minecraft:iron_helmet
+617,Accelgor,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+618,Stunfisk,Mud,often,2,,yes,minecraft:mud
+618,Stunfisk,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+619,Mienfoo,Expert Belt,sometimes,1,,yes,cobblemon:expert_belt
+619,Mienfoo,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+620,Mienshao,Expert Belt,sometimes,1,,yes,cobblemon:expert_belt
+620,Mienshao,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+621,Druddigon,Dragon Fang,sometimes,1,,yes,cobblemon:dragon_fang
+621,Druddigon,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+622,Golett,Clay Ball,often,1,,yes,minecraft:clay_ball
+622,Golett,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+622,Golett,Light Clay,sometimes,1,,yes,cobblemon:light_clay
+623,Golurk,Clay Ball,often,2,,yes,minecraft:clay_ball
+623,Golurk,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+623,Golurk,Light Clay,sometimes,1,,yes,cobblemon:light_clay
+624,Pawniard,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+624,Pawniard,Iron Helmet,sometimes,1,,yes,minecraft:iron_helmet
+625,Bisharp,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+625,Bisharp,Iron Helmet,sometimes,1,,yes,minecraft:iron_helmet
+626,Bouffalant,Brown Wool,often,2,,yes,minecraft:brown_wool
+626,Bouffalant,Leather,often,2,,yes,minecraft:leather
+626,Bouffalant,Raw Beef,often,3,,yes,minecraft:beef
+626,Bouffalant,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+627,Rufflet,Feather,often,1,,yes,minecraft:feather
+627,Rufflet,Raw Chicken,often,1,,yes,minecraft:chicken
+627,Rufflet,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+628,Braviary,Feather,often,2,,yes,minecraft:feather
+628,Braviary,Raw Chicken,often,1,,yes,minecraft:chicken
+628,Braviary,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+628,Braviary,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+628,Hisuian Braviary,Feather,often,2,,yes,minecraft:feather
+628,Hisuian Braviary,Raw Chicken,often,1,,yes,minecraft:chicken
+628,Hisuian Braviary,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+628,Hisuian Braviary,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+631,Heatmor,Blaze Powder,sometimes,1,,yes,minecraft:blaze_powder
+631,Heatmor,Flame Orb,sometimes,1,,yes,cobblemon:flame_orb
+631,Heatmor,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+632,Durant,Raw Iron,often,1,,yes,minecraft:raw_iron
+632,Durant,Occa Berry,sometimes,1,,yes,cobblemon:occa_berry
+633,Deino,Dragon’s Breath,often,1,,yes,minecraft:dragon_breath
+633,Deino,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+634,Zweilous,Dragon’s Breath,often,2,,yes,minecraft:dragon_breath
+634,Zweilous,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+635,Hydreigon,Dragon’s Breath,often,3,,yes,minecraft:dragon_breath
+635,Hydreigon,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+636,Larvesta,String,often,1,,yes,minecraft:string
+636,Larvesta,Blaze Powder,sometimes,1,,yes,minecraft:blaze_powder
+636,Larvesta,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+636,Larvesta,Silver Powder,sometimes,1,,yes,cobblemon:silver_powder
+637,Volcarona,Blaze Powder,sometimes,1,,yes,minecraft:blaze_powder
+637,Volcarona,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+637,Volcarona,Silver Powder,sometimes,1,,yes,cobblemon:silver_powder
+650,Chespin,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+651,Quilladin,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+652,Chesnaught,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+653,Fennekin,Blaze Powder,often,1,,yes,minecraft:blaze_powder
+653,Fennekin,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+654,Braixen,Blaze Powder,often,2,,yes,minecraft:blaze_powder
+654,Braixen,Stick,often,1,,yes,minecraft:stick
+654,Braixen,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+655,Delphox,Blaze Powder,often,3,,yes,minecraft:blaze_powder
+655,Delphox,Stick,often,1,,yes,minecraft:stick
+655,Delphox,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+656,Froakie,Pearlescent Froglight,often,1,,yes,minecraft:pearlescent_froglight
+656,Froakie,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+657,Frogadier,Pearlescent Froglight,often,2,,yes,minecraft:pearlescent_froglight
+657,Frogadier,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+658,Greninja,Pearlescent Froglight,often,3,,yes,minecraft:pearlescent_froglight
+658,Greninja,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+659,Bunnelby,Rabbit Hide,often,1,,yes,minecraft:rabbit_hide
+659,Bunnelby,Raw Rabbit,often,1,,yes,minecraft:rabbit
+659,Bunnelby,Carrot,sometimes,1,,yes,minecraft:carrot
+659,Bunnelby,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+659,Bunnelby,Rabbit’s Foot,sometimes,1,,yes,minecraft:rabbit_foot
+660,Diggersby,Rabbit Hide,often,2,,yes,minecraft:rabbit_hide
+660,Diggersby,Raw Rabbit,often,1,,yes,minecraft:rabbit
+660,Diggersby,Carrot,sometimes,1,,yes,minecraft:carrot
+660,Diggersby,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+660,Diggersby,Rabbit’s Foot,sometimes,1,,yes,minecraft:rabbit_foot
+661,Fletchling,Feather,often,1,,yes,minecraft:feather
+661,Fletchling,Raw Chicken,often,1,,yes,minecraft:chicken
+661,Fletchling,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+662,Fletchinder,Feather,often,2,,yes,minecraft:feather
+662,Fletchinder,Raw Chicken,often,1,,yes,minecraft:chicken
+662,Fletchinder,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+662,Fletchinder,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+663,Talonflame,Feather,often,3,,yes,minecraft:feather
+663,Talonflame,Raw Chicken,often,1,,yes,minecraft:chicken
+663,Talonflame,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+663,Talonflame,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+664,Scatterbug,String,often,1,,yes,minecraft:string
+664,Scatterbug,Bright Powder,sometimes,1,,yes,cobblemon:bright_powder
+664,Scatterbug,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+665,Spewpa,String,often,2,,yes,minecraft:string
+665,Spewpa,Bright Powder,sometimes,1,,yes,cobblemon:bright_powder
+665,Spewpa,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+666,Vivillon,Bright Powder,sometimes,1,,yes,cobblemon:bright_powder
+666,Vivillon,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+666,Vivillon,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+667,Litleo,Rotten Flesh,often,1,,yes,minecraft:rotten_flesh
+667,Litleo,Blaze Powder,sometimes,1,,yes,minecraft:blaze_powder
+667,Litleo,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+668,Pyroar,Rotten Flesh,often,2,,yes,minecraft:rotten_flesh
+668,Pyroar,Blaze Powder,sometimes,1,,yes,minecraft:blaze_powder
+668,Pyroar,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+669,Flabébé,Poppy,often,1,,yes,minecraft:poppy
+669,Flabébé,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+669,Flabébé (Blue Flower),Cornflower,often,1,,yes,minecraft:cornflower
+669,Flabébé (Blue Flower),Misty Seed,sometimes,1,,yes,cobblemon:misty_seed
+669,Flabébé (Orange Flower),Orange Tulip,often,1,,yes,minecraft:orange_tulip
+669,Flabébé (Orange Flower),Misty Seed,sometimes,1,,yes,cobblemon:misty_seed
+669,Flabébé (White Flower),Oxeye Daisy,often,1,,yes,minecraft:oxeye_daisy
+669,Flabébé (White Flower),Misty Seed,sometimes,1,,yes,cobblemon:misty_seed
+669,Flabébé (Yellow Flower),Dandelion,often,1,,yes,minecraft:dandelion
+669,Flabébé (Yellow Flower),Misty Seed,sometimes,1,,yes,cobblemon:misty_seed
+670,Floette,Poppy,often,1,,yes,minecraft:poppy
+670,Floette,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+670,Floette (Blue Flower),Cornflower,often,1,,yes,minecraft:cornflower
+670,Floette (Blue Flower),Misty Seed,sometimes,1,,yes,cobblemon:misty_seed
+670,Floette (Eternal Flower),Wither Rose,often,1,,yes,minecraft:wither_rose
+670,Floette (Eternal Flower),Misty Seed,sometimes,1,,yes,cobblemon:misty_seed
+670,Floette (Orange Flower),Orange Tulip,often,1,,yes,minecraft:orange_tulip
+670,Floette (Orange Flower),Misty Seed,sometimes,1,,yes,cobblemon:misty_seed
+670,Floette (White Flower),Oxeye Daisy,often,1,,yes,minecraft:oxeye_daisy
+670,Floette (White Flower),Misty Seed,sometimes,1,,yes,cobblemon:misty_seed
+670,Floette (Yellow Flower),Dandelion,often,1,,yes,minecraft:dandelion
+670,Floette (Yellow Flower),Misty Seed,sometimes,1,,yes,cobblemon:misty_seed
+671,Florges,Poppy,often,3,,yes,minecraft:poppy
+671,Florges,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+671,Florges (Blue Flower),Cornflower,often,3,,yes,minecraft:cornflower
+671,Florges (Blue Flower),Misty Seed,sometimes,1,,yes,cobblemon:misty_seed
+671,Florges (Orange Flower),Orange Tulip,often,3,,yes,minecraft:orange_tulip
+671,Florges (Orange Flower),Misty Seed,sometimes,1,,yes,cobblemon:misty_seed
+671,Florges (White Flower),Oxeye Daisy,often,3,,yes,minecraft:oxeye_daisy
+671,Florges (White Flower),Misty Seed,sometimes,1,,yes,cobblemon:misty_seed
+671,Florges (Yellow Flower),Dandelion,often,3,,yes,minecraft:dandelion
+671,Florges (Yellow Flower),Misty Seed,sometimes,1,,yes,cobblemon:misty_seed
+672,Skiddo,Raw Mutton,often,2,,yes,minecraft:mutton
+672,Skiddo,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+673,Gogoat,Raw Mutton,often,3,,yes,minecraft:mutton
+673,Gogoat,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+674,Pancham,Bamboo,often,1,,yes,minecraft:bamboo
+674,Pancham,Mental Herb,sometimes,1,,yes,cobblemon:mental_herb
+674,Pancham,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+675,Pangoro,Bamboo,often,2,,yes,minecraft:bamboo
+675,Pangoro,Mental Herb,sometimes,1,,yes,cobblemon:mental_herb
+675,Pangoro,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+676,Furfrou,Bone,often,2,,yes,minecraft:bone
+676,Furfrou,White Wool,often,2,,yes,minecraft:white_wool
+676,Furfrou,Silk Scarf,sometimes,1,,yes,cobblemon:silk_scarf
+677,Espurr,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+678,Meowstic,Colbur Berry,sometimes,1,,yes,cobblemon:colbur_berry
+679,Honedge,Iron Nugget,often,1,,yes,minecraft:iron_nugget
+679,Honedge,Dusk Stone,sometimes,1,,yes,cobblemon:dusk_stone
+679,Honedge,Iron Sword,sometimes,1,,yes,minecraft:iron_sword
+680,Doublade,Iron Nugget,often,2,,yes,minecraft:iron_nugget
+680,Doublade,Dusk Stone,sometimes,1,,yes,cobblemon:dusk_stone
+680,Doublade,Iron Sword,sometimes,1,,yes,minecraft:iron_sword
+681,Aegislash,Iron Nugget,often,3,,yes,minecraft:iron_nugget
+681,Aegislash,Ability Shield,sometimes,1,,yes,cobblemon:ability_shield
+681,Aegislash,Dusk Stone,sometimes,1,,yes,cobblemon:dusk_stone
+681,Aegislash,Iron Sword,sometimes,1,,yes,minecraft:iron_sword
+682,Spritzee,Fairy Feather,sometimes,1,,yes,cobblemon:fairy_feather
+682,Spritzee,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+683,Aromatisse,Fairy Feather,sometimes,1,,yes,cobblemon:fairy_feather
+683,Aromatisse,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+684,Swirlix,Sugar,often,1,,yes,minecraft:sugar
+684,Swirlix,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+684,Swirlix,Cake,sometimes,1,,yes,minecraft:cake
+685,Slurpuff,Sugar,often,2,,yes,minecraft:sugar
+685,Slurpuff,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+685,Slurpuff,Cake,sometimes,1,,yes,minecraft:cake
+686,Inkay,Ink Sac,often,1,,yes,minecraft:ink_sac
+686,Inkay,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+687,Malamar,Ink Sac,often,2,,yes,minecraft:ink_sac
+687,Malamar,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+688,Binacle,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+689,Barbaracle,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+690,Skrelp,Kelp,often,1,,yes,minecraft:kelp
+690,Skrelp,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+691,Dragalge,Kelp,often,2,,yes,minecraft:kelp
+691,Dragalge,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+696,Tyrunt,Razor Fang,sometimes,1,,yes,cobblemon:razor_fang
+697,Tyrantrum,Razor Fang,sometimes,1,,yes,cobblemon:razor_fang
+698,Amaura,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+699,Aurorus,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+700,Sylveon,Fairy Feather,sometimes,1,,yes,cobblemon:fairy_feather
+700,Sylveon,Shiny Stone,sometimes,1,,yes,cobblemon:shiny_stone
+701,Hawlucha,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+701,Hawlucha,Expert Belt,sometimes,1,,yes,cobblemon:expert_belt
+701,Hawlucha,King’s Rock,sometimes,1,,yes,cobblemon:kings_rock
+702,Dedenne,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+703,Carbink,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+703,Carbink,Diamond,sometimes,1,,yes,minecraft:diamond
+703,Carbink,Float Stone,sometimes,1,,yes,cobblemon:float_stone
+704,Goomy,Slimeball,often,1,,yes,minecraft:slime_ball
+704,Goomy,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+704,Goomy,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+705,Sliggoo,Slimeball,often,2,,yes,minecraft:slime_ball
+705,Sliggoo,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+705,Sliggoo,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+705,Hisuian Sliggoo,Iron Ingot,often,3,,yes,minecraft:iron_ingot
+705,Hisuian Sliggoo,Slimeball,often,3,,yes,minecraft:slime_ball
+705,Hisuian Sliggoo,Bluk Berry,sometimes,1,,yes,cobblemon:bluk_berry
+705,Hisuian Sliggoo,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+706,Goodra,Slimeball,often,3,,yes,minecraft:slime_ball
+706,Goodra,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+706,Goodra,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+706,Hisuian Goodra,Iron Ingot,often,4,,yes,minecraft:iron_ingot
+706,Hisuian Goodra,Slimeball,often,4,,yes,minecraft:slime_ball
+706,Hisuian Goodra,Bluk Berry,sometimes,1,,yes,cobblemon:bluk_berry
+706,Hisuian Goodra,Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+707,Klefki,Name Tag,sometimes,1,,yes,minecraft:name_tag
+708,Phantump,Jack o’Lantern,often,1,,yes,minecraft:jack_o_lantern
+708,Phantump,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+708,Phantump,Spell Tag,sometimes,1,,yes,cobblemon:spell_tag
+709,Trevenant,Jack o’Lantern,often,1,,yes,minecraft:jack_o_lantern
+709,Trevenant,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+709,Trevenant,Spell Tag,sometimes,1,,yes,cobblemon:spell_tag
+710,Pumpkaboo,Pumpkin Seeds,often,1,,yes,minecraft:pumpkin_seeds
+710,Pumpkaboo,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+710,Pumpkaboo,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+711,Gourgeist,Pumpkin Seeds,often,2,,yes,minecraft:pumpkin_seeds
+711,Gourgeist,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+711,Gourgeist,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+712,Bergmite,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+712,Bergmite,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+713,Avalugg,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+713,Avalugg,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+713,Hisuian Avalugg,Ice,often,2,,yes,minecraft:ice
+713,Hisuian Avalugg,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+713,Hisuian Avalugg,Never-Melt Ice,sometimes,1,,yes,cobblemon:never_melt_ice
+714,Noibat,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+714,Noibat,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+715,Noivern,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+715,Noivern,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+722,Rowlet,Feather,often,1,,yes,minecraft:feather
+722,Rowlet,Raw Chicken,often,1,,yes,minecraft:chicken
+722,Rowlet,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+723,Dartrix,Feather,often,2,,yes,minecraft:feather
+723,Dartrix,Raw Chicken,often,1,,yes,minecraft:chicken
+723,Dartrix,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+724,Decidueye,Feather,often,3,,yes,minecraft:feather
+724,Decidueye,Raw Chicken,often,1,,yes,minecraft:chicken
+724,Decidueye,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+724,Hisuian Decidueye,Feather,often,4,,yes,minecraft:feather
+724,Hisuian Decidueye,Raw Chicken,often,1,,yes,minecraft:chicken
+724,Hisuian Decidueye,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+725,Litten,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+725,Litten,Expert Belt,sometimes,1,,yes,cobblemon:expert_belt
+726,Torracat,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+726,Torracat,Expert Belt,sometimes,1,,yes,cobblemon:expert_belt
+727,Incineroar,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+727,Incineroar,Expert Belt,sometimes,1,,yes,cobblemon:expert_belt
+728,Popplio,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+728,Popplio,Throat Spray,sometimes,1,,yes,cobblemon:throat_spray
+729,Brionne,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+729,Brionne,Throat Spray,sometimes,1,,yes,cobblemon:throat_spray
+730,Primarina,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+730,Primarina,Throat Spray,sometimes,1,,yes,cobblemon:throat_spray
+731,Pikipek,Feather,often,1,,yes,minecraft:feather
+731,Pikipek,Raw Chicken,often,1,,yes,minecraft:chicken
+732,Trumbeak,Feather,often,2,,yes,minecraft:feather
+732,Trumbeak,Raw Chicken,often,1,,yes,minecraft:chicken
+732,Trumbeak,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+733,Toucannon,Feather,often,3,,yes,minecraft:feather
+733,Toucannon,Raw Chicken,often,1,,yes,minecraft:chicken
+733,Toucannon,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+734,Yungoos,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+735,Gumshoos,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+736,Grubbin,String,often,1,,yes,minecraft:string
+736,Grubbin,Cell Battery,sometimes,1,,yes,cobblemon:cell_battery
+736,Grubbin,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+737,Charjabug,String,often,2,,yes,minecraft:string
+737,Charjabug,Cell Battery,sometimes,1,,yes,cobblemon:cell_battery
+737,Charjabug,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+738,Vikavolt,Cell Battery,sometimes,1,,yes,cobblemon:cell_battery
+738,Vikavolt,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+739,Crabrawler,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+740,Crabominable,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+742,Cutiefly,Honey Bottle,often,1,,yes,minecraft:honey_bottle
+742,Cutiefly,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+743,Ribombee,Honey Bottle,often,2,,yes,minecraft:honey_bottle
+743,Ribombee,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+744,Rockruff,Bone,often,1,,yes,minecraft:bone
+744,Rockruff,Rotten Flesh,often,1,,yes,minecraft:rotten_flesh
+744,Rockruff,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+744,Rockruff,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+745,Lycanroc,Bone,often,2,,yes,minecraft:bone
+745,Lycanroc,Rotten Flesh,often,2,,yes,minecraft:rotten_flesh
+745,Lycanroc,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+745,Lycanroc,Hard Stone,sometimes,1,,yes,cobblemon:hard_stone
+746,Wishiwashi,Raw Cod,often,1,,yes,minecraft:cod
+746,Wishiwashi,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+747,Mareanie,Slimeball,often,1,,yes,minecraft:slime_ball
+747,Mareanie,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+747,Mareanie,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+748,Toxapex,Slimeball,often,2,,yes,minecraft:slime_ball
+748,Toxapex,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+748,Toxapex,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+749,Mudbray,Clay Ball,often,1,,yes,minecraft:clay_ball
+749,Mudbray,Leather,often,1,,yes,minecraft:leather
+749,Mudbray,Light Clay,sometimes,1,,yes,cobblemon:light_clay
+749,Mudbray,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+750,Mudsdale,Clay Ball,often,2,,yes,minecraft:clay_ball
+750,Mudsdale,Leather,often,2,,yes,minecraft:leather
+750,Mudsdale,Light Clay,sometimes,1,,yes,cobblemon:light_clay
+750,Mudsdale,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+751,Dewpider,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+751,Dewpider,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+752,Araquanid,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+752,Araquanid,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+753,Fomantis,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+753,Fomantis,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+754,Lurantis,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+754,Lurantis,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+755,Morelull,Brown Mushroom,often,1,,yes,minecraft:brown_mushroom
+755,Morelull,Bright Powder,sometimes,1,,yes,cobblemon:bright_powder
+755,Morelull,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+755,Morelull,Luminous Moss,sometimes,1,,yes,cobblemon:luminous_moss
+756,Shiinotic,Brown Mushroom,often,2,,yes,minecraft:brown_mushroom
+756,Shiinotic,Bright Powder,sometimes,1,,yes,cobblemon:bright_powder
+756,Shiinotic,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+756,Shiinotic,Luminous Moss,sometimes,1,,yes,cobblemon:luminous_moss
+757,Salandit,Rotten Flesh,often,1,,yes,minecraft:rotten_flesh
+757,Salandit,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+757,Salandit,Smoke Ball,sometimes,1,,yes,cobblemon:smoke_ball
+758,Salazzle,Rotten Flesh,often,2,,yes,minecraft:rotten_flesh
+758,Salazzle,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+758,Salazzle,Smoke Ball,sometimes,1,,yes,cobblemon:smoke_ball
+759,Stufful,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+760,Bewear,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+761,Bounsweet,Grassy Seed,sometimes,1,,yes,cobblemon:grassy_seed
+761,Bounsweet,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+762,Steenee,Grassy Seed,sometimes,1,,yes,cobblemon:grassy_seed
+762,Steenee,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+763,Tsareena,Grassy Seed,sometimes,1,,yes,cobblemon:grassy_seed
+763,Tsareena,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+764,Comfey,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+764,Comfey,Misty Seed,sometimes,1,,yes,cobblemon:misty_seed
+767,Wimpod,Bluk Berry,sometimes,1,,yes,cobblemon:bluk_berry
+768,Golisopod,Bluk Berry,sometimes,1,,yes,cobblemon:bluk_berry
+769,Sandygast,Sand,often,1,,yes,minecraft:sand
+769,Sandygast,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+769,Sandygast,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+770,Palossand,Sand,often,2,,yes,minecraft:sand
+770,Palossand,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+770,Palossand,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+771,Pyukumuku,Slimeball,often,2,,yes,minecraft:slime_ball
+774,Minior,Float Stone,sometimes,1,,yes,cobblemon:float_stone
+775,Komala,Acacia Log,often,1,,yes,minecraft:acacia_log
+775,Komala,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+776,Turtonator,Turtle Scute,often,2,,yes,minecraft:turtle_scute
+776,Turtonator,Charcoal,sometimes,1,,yes,minecraft:charcoal
+776,Turtonator,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+777,Togedemaru,Electric Seed,sometimes,1,,yes,cobblemon:electric_seed
+777,Togedemaru,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+778,Mimikyu,Chesto Berry,sometimes,1,,yes,cobblemon:chesto_berry
+778,Mimikyu,Spell Tag,sometimes,1,,yes,cobblemon:spell_tag
+779,Bruxish,Raw Cod,often,1,,yes,minecraft:cod
+779,Bruxish,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+779,Bruxish,Razor Fang,sometimes,1,,yes,cobblemon:razor_fang
+780,Drampa,Dragon’s Breath,sometimes,1,,yes,minecraft:dragon_breath
+780,Drampa,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+781,Dhelmise,Kelp,often,2,,yes,minecraft:kelp
+781,Dhelmise,Raw Iron,often,2,,yes,minecraft:raw_iron
+782,Jangmo-o,Dragon Scale,often,1,,yes,cobblemon:dragon_scale
+782,Jangmo-o,Razor Claw,sometimes,1,,yes,cobblemon:razor_claw
+782,Jangmo-o,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+783,Hakamo-o,Dragon Scale,often,2,,yes,cobblemon:dragon_scale
+783,Hakamo-o,Razor Claw,sometimes,1,,yes,cobblemon:razor_claw
+783,Hakamo-o,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+784,Kommo-o,Dragon Scale,often,3,,yes,cobblemon:dragon_scale
+784,Kommo-o,Razor Claw,sometimes,1,,yes,cobblemon:razor_claw
+784,Kommo-o,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+803,Poipole,Echo Shard,often,2,,no,minecraft:echo_shard
+804,Naganadel,Echo Shard,often,3,,no,minecraft:echo_shard
+810,Grookey,Stick,often,1,,yes,minecraft:stick
+810,Grookey,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+811,Thwackey,Stick,often,2,,yes,minecraft:stick
+811,Thwackey,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+812,Rillaboom,Stick,often,2,,yes,minecraft:stick
+812,Rillaboom,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+813,Scorbunny,Rabbit Hide,often,1,,yes,minecraft:rabbit_hide
+813,Scorbunny,Raw Rabbit,often,1,,yes,minecraft:rabbit
+813,Scorbunny,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+813,Scorbunny,Rabbit’s Foot,sometimes,1,,yes,minecraft:rabbit_foot
+814,Raboot,Rabbit Hide,often,2,,yes,minecraft:rabbit_hide
+814,Raboot,Raw Rabbit,often,1,,yes,minecraft:rabbit
+814,Raboot,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+814,Raboot,Rabbit’s Foot,sometimes,1,,yes,minecraft:rabbit_foot
+815,Cinderace,Rabbit Hide,often,3,,yes,minecraft:rabbit_hide
+815,Cinderace,Raw Rabbit,often,1,,yes,minecraft:rabbit
+815,Cinderace,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+815,Cinderace,Rabbit’s Foot,sometimes,1,,yes,minecraft:rabbit_foot
+816,Sobble,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+817,Drizzile,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+818,Inteleon,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+819,Skwovet,Oran Berry,often,1,,yes,cobblemon:oran_berry
+820,Greedent,Oran Berry,often,2,,yes,cobblemon:oran_berry
+821,Rookidee,Feather,often,1,,yes,minecraft:feather
+821,Rookidee,Raw Chicken,often,1,,yes,minecraft:chicken
+821,Rookidee,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+822,Corvisquire,Feather,often,2,,yes,minecraft:feather
+822,Corvisquire,Raw Chicken,often,1,,yes,minecraft:chicken
+822,Corvisquire,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+822,Corvisquire,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+823,Corviknight,Feather,often,3,,yes,minecraft:feather
+823,Corviknight,Raw Chicken,often,1,,yes,minecraft:chicken
+823,Corviknight,Metal Coat,sometimes,1,,yes,cobblemon:metal_coat
+823,Corviknight,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+827,Nickit,Sweet Berries,often,3,,yes,minecraft:sweet_berries
+827,Nickit,Emerald,sometimes,1,,yes,minecraft:emerald
+827,Nickit,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+828,Thievul,Sweet Berries,often,4,,yes,minecraft:sweet_berries
+828,Thievul,Emerald,sometimes,1,,yes,minecraft:emerald
+828,Thievul,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+829,Gossifleur,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+830,Eldegoss,White Wool,often,2,,yes,minecraft:white_wool
+830,Eldegoss,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+831,Wooloo,Raw Mutton,often,2,,yes,minecraft:mutton
+831,Wooloo,White Wool,often,1,,yes,minecraft:white_wool
+832,Dubwool,Raw Mutton,often,3,,yes,minecraft:mutton
+832,Dubwool,White Wool,often,2,,yes,minecraft:white_wool
+833,Chewtle,Turtle Scute,often,1,,yes,minecraft:turtle_scute
+833,Chewtle,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+834,Drednaw,Turtle Scute,often,2,,yes,minecraft:turtle_scute
+834,Drednaw,Rindo Berry,sometimes,1,,yes,cobblemon:rindo_berry
+835,Yamper,Bone,often,1,,yes,minecraft:bone
+835,Yamper,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+836,Boltund,Bone,often,2,,yes,minecraft:bone
+836,Boltund,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+837,Rolycoly,Coal,often,1,,yes,minecraft:coal
+837,Rolycoly,Black Augurite,sometimes,1,,yes,cobblemon:black_augurite
+837,Rolycoly,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+838,Carkol,Coal,often,2,,yes,minecraft:coal
+838,Carkol,Black Augurite,sometimes,1,,yes,cobblemon:black_augurite
+838,Carkol,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+839,Coalossal,Coal,often,3,,yes,minecraft:coal
+839,Coalossal,Black Augurite,sometimes,1,,yes,cobblemon:black_augurite
+839,Coalossal,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+840,Applin,Apple,often,1,,yes,minecraft:apple
+840,Applin,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+841,Flapple,Apple,often,1,,yes,minecraft:apple
+841,Flapple,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+842,Appletun,Apple,often,1,,yes,minecraft:apple
+842,Appletun,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+843,Silicobra,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+844,Sandaconda,Soft Sand,sometimes,1,,yes,cobblemon:soft_sand
+845,Cramorant,Feather,often,2,,yes,minecraft:feather
+845,Cramorant,Raw Chicken,often,1,,yes,minecraft:chicken
+845,Cramorant,Raw Cod,often,2,,yes,minecraft:cod
+845,Cramorant,Wacan Berry,sometimes,1,,yes,cobblemon:wacan_berry
+846,Arrokuda,Raw Salmon,often,1,,yes,minecraft:salmon
+846,Arrokuda,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+847,Barraskewda,Raw Salmon,often,1,,yes,minecraft:salmon
+847,Barraskewda,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+848,Toxel,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+849,Toxtricity,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+849,Toxtricity (Low Key Form),Shed Shell,sometimes,1,,yes,cobblemon:shed_shell
+850,Sizzlipede,Blaze Powder,sometimes,1,,yes,minecraft:blaze_powder
+850,Sizzlipede,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+851,Centiskorch,Blaze Powder,sometimes,1,,yes,minecraft:blaze_powder
+851,Centiskorch,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+852,Clobbopus,Ink Sac,often,3,,yes,minecraft:ink_sac
+852,Clobbopus,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+853,Grapploct,Ink Sac,often,4,,yes,minecraft:ink_sac
+853,Grapploct,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+854,Sinistea,Spell Tag,sometimes,1,,yes,cobblemon:spell_tag
+855,Polteageist,Spell Tag,sometimes,1,,yes,cobblemon:spell_tag
+856,Hatenna,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+857,Hattrem,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+858,Hatterene,Babiri Berry,sometimes,1,,yes,cobblemon:babiri_berry
+859,Impidimp,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+860,Morgrem,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+861,Grimmsnarl,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+862,Obstagoon,Chople Berry,sometimes,1,,yes,cobblemon:chople_berry
+863,Perrserker,Razor Claw,sometimes,1,,yes,cobblemon:razor_claw
+863,Perrserker,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+864,Cursola,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+865,Sirfetch’d,Feather,often,2,,yes,minecraft:feather
+865,Sirfetch’d,Medicinal Leek,often,1,,yes,cobblemon:medicinal_leek
+865,Sirfetch’d,Raw Chicken,often,1,,yes,minecraft:chicken
+865,Sirfetch’d,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+866,Mr. Rime,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+867,Runerigus,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+868,Milcery,Sugar,often,1,,yes,minecraft:sugar
+869,Alcremie,Sugar,often,2,,yes,minecraft:sugar
+869,Alcremie,Cake,sometimes,1,,yes,minecraft:cake
+870,Falinks,Golden Helmet,sometimes,1,,yes,minecraft:golden_helmet
+870,Falinks,Nanab Berry,sometimes,1,,yes,cobblemon:nanab_berry
+872,Snom,Snowball,often,1,,yes,minecraft:snowball
+872,Snom,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+872,Snom,Silver Powder,sometimes,1,,yes,cobblemon:silver_powder
+873,Frosmoth,Snowball,often,2,,yes,minecraft:snowball
+873,Frosmoth,Charti Berry,sometimes,1,,yes,cobblemon:charti_berry
+873,Frosmoth,Silver Powder,sometimes,1,,yes,cobblemon:silver_powder
+874,Stonjourner,Stone,often,2,,yes,minecraft:stone
+874,Stonjourner,Luminous Moss,sometimes,1,,yes,cobblemon:luminous_moss
+875,Eiscue,Blue Ice,often,1,,yes,minecraft:blue_ice
+875,Eiscue,Feather,often,1,,yes,minecraft:feather
+875,Eiscue,Raw Chicken,often,1,,yes,minecraft:chicken
+875,Eiscue,Raw Cod,often,1,,yes,minecraft:cod
+875,Eiscue,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+876,Indeedee,Bluk Berry,sometimes,1,,yes,cobblemon:bluk_berry
+876,Indeedee,Room Service,sometimes,1,,yes,cobblemon:room_service
+877,Morpeko,Roseli Berry,sometimes,1,,yes,cobblemon:roseli_berry
+878,Cufant,Raw Copper,often,1,,yes,minecraft:raw_copper
+878,Cufant,Lagging Tail,sometimes,1,,yes,cobblemon:lagging_tail
+878,Cufant,Nanab Berry,sometimes,1,,yes,cobblemon:nanab_berry
+879,Copperajah,Raw Copper,often,2,,yes,minecraft:raw_copper
+879,Copperajah,Lagging Tail,sometimes,1,,yes,cobblemon:lagging_tail
+879,Copperajah,Nanab Berry,sometimes,1,,yes,cobblemon:nanab_berry
+880,Dracozolt,Bone,often,2,,no,minecraft:bone
+880,Dracozolt,Feather,often,2,,no,minecraft:feather
+881,Arctozolt,Bone,often,2,,no,minecraft:bone
+881,Arctozolt,Feather,often,2,,no,minecraft:feather
+882,Dracovish,Bone,often,2,,no,minecraft:bone
+882,Dracovish,Raw Cod,often,1,,no,minecraft:cod
+883,Arctovish,Bone,often,2,,no,minecraft:bone
+883,Arctovish,Raw Cod,often,1,,no,minecraft:cod
+884,Duraludon,Iron Ingot,often,1,,yes,minecraft:iron_ingot
+885,Dreepy,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+885,Dreepy,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+886,Drakloak,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+886,Drakloak,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+887,Dragapult,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+887,Dragapult,Phantom Membrane,sometimes,1,,yes,minecraft:phantom_membrane
+899,Wyrdeer,Leather,often,2,,yes,minecraft:leather
+899,Wyrdeer,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+900,Kleavor,Stone Axe,often,2,,yes,minecraft:stone_axe
+900,Kleavor,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+901,Ursaluna,Sweet Berries,often,5,,yes,minecraft:sweet_berries
+901,Ursaluna,Honey Bottle,sometimes,1,,yes,minecraft:honey_bottle
+901,Ursaluna,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+901,Ursaluna,Peat Block,sometimes,1,,yes,cobblemon:peat_block
+902,Basculegion,Raw Salmon,often,1,,yes,minecraft:salmon
+902,Basculegion,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+903,Sneasler,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+903,Sneasler,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+903,Sneasler,Razor Claw,sometimes,1,,yes,cobblemon:razor_claw
+904,Overqwil,Prismarine Shard,often,2,,yes,minecraft:prismarine_shard
+904,Overqwil,Pufferfish,often,1,,yes,minecraft:pufferfish
+904,Overqwil,Poison Barb,sometimes,1,,yes,cobblemon:poison_barb
+906,Sprigatito,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+907,Floragato,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+908,Meowscarada,Miracle Seed,sometimes,1,,yes,cobblemon:miracle_seed
+909,Fuecoco,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+910,Crocalor,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+911,Skeledirge,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+912,Quaxly,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+913,Quaxwell,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+914,Quaquaval,Mystic Water,sometimes,1,,yes,cobblemon:mystic_water
+915,Lechonk,Raw Porkchop,often,2,,yes,minecraft:porkchop
+915,Lechonk,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+916,Oinkologne,Raw Porkchop,often,3,,yes,minecraft:porkchop
+916,Oinkologne,Oran Berry,sometimes,1,,yes,cobblemon:oran_berry
+917,Tarountula,Spider Eye,often,1,,yes,minecraft:spider_eye
+917,Tarountula,String,often,1,,yes,minecraft:string
+918,Spidops,Spider Eye,often,2,,yes,minecraft:spider_eye
+918,Spidops,String,often,2,,yes,minecraft:string
+919,Nymble,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+920,Lokix,Coba Berry,sometimes,1,,yes,cobblemon:coba_berry
+924,Tandemaus,Wheat Seeds,often,1,,yes,minecraft:wheat_seeds
+924,Tandemaus,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+925,Maushold,Wheat Seeds,often,2,,yes,minecraft:wheat_seeds
+925,Maushold,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+926,Fidough,Bread,often,1,,yes,minecraft:bread
+926,Fidough,Nanab Berry,sometimes,1,,yes,cobblemon:nanab_berry
+927,Dachsbun,Bread,often,2,,yes,minecraft:bread
+927,Dachsbun,Nanab Berry,sometimes,1,,yes,cobblemon:nanab_berry
+928,Smoliv,Big Root,sometimes,1,,yes,cobblemon:big_root
+928,Smoliv,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+929,Dolliv,Big Root,sometimes,1,,yes,cobblemon:big_root
+929,Dolliv,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+930,Arboliva,Big Root,sometimes,1,,yes,cobblemon:big_root
+930,Arboliva,Kebia Berry,sometimes,1,,yes,cobblemon:kebia_berry
+931,Squawkabilly,Feather,often,2,,yes,minecraft:feather
+931,Squawkabilly,Raw Chicken,often,1,,yes,minecraft:chicken
+931,Squawkabilly,Chilan Berry,sometimes,1,,yes,cobblemon:chilan_berry
+932,Nacli,Calcite,often,1,,yes,minecraft:calcite
+932,Nacli,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+933,Naclstack,Calcite,often,2,,yes,minecraft:calcite
+933,Naclstack,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+934,Garganacl,Calcite,often,3,,yes,minecraft:calcite
+934,Garganacl,Passho Berry,sometimes,1,,yes,cobblemon:passho_berry
+935,Charcadet,Blaze Rod,often,1,near a Nether fortress or bastion,yes,minecraft:blaze_rod
+935,Charcadet,Charcoal,often,2,,yes,minecraft:charcoal
+935,Charcadet,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+935,Charcadet,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+936,Armarouge,Blaze Rod,often,2,near a Nether fortress or bastion,yes,minecraft:blaze_rod
+936,Armarouge,Charcoal,often,2,,yes,minecraft:charcoal
+936,Armarouge,Auspicious Armor,sometimes,1,,yes,cobblemon:auspicious_armor
+936,Armarouge,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+936,Armarouge,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+937,Ceruledge,Blaze Rod,often,2,near a Nether fortress or bastion,yes,minecraft:blaze_rod
+937,Ceruledge,Charcoal,often,2,,yes,minecraft:charcoal
+937,Ceruledge,Charcoal Stick,sometimes,1,,yes,cobblemon:charcoal_stick
+937,Ceruledge,Malicious Armor,sometimes,1,,yes,cobblemon:malicious_armor
+937,Ceruledge,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+938,Tadbulb,Ochre Froglight,sometimes,1,,yes,minecraft:ochre_froglight
+938,Tadbulb,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+939,Bellibolt,Ochre Froglight,sometimes,1,,yes,minecraft:ochre_froglight
+939,Bellibolt,Wepear Berry,sometimes,1,,yes,cobblemon:wepear_berry
+940,Wattrel,Feather,often,1,,yes,minecraft:feather
+940,Wattrel,Raw Chicken,often,1,,yes,minecraft:chicken
+940,Wattrel,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+941,Kilowattrel,Feather,often,2,,yes,minecraft:feather
+941,Kilowattrel,Raw Chicken,often,1,,yes,minecraft:chicken
+941,Kilowattrel,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+941,Kilowattrel,Sharp Beak,sometimes,1,,yes,cobblemon:sharp_beak
+942,Maschiff,Bone,often,1,,yes,minecraft:bone
+942,Maschiff,Rotten Flesh,often,1,,yes,minecraft:rotten_flesh
+942,Maschiff,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+943,Mabosstiff,Bone,often,2,,yes,minecraft:bone
+943,Mabosstiff,Rotten Flesh,often,2,,yes,minecraft:rotten_flesh
+943,Mabosstiff,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+944,Shroodle,Nanab Berry,sometimes,1,,yes,cobblemon:nanab_berry
+945,Grafaiai,Nanab Berry,sometimes,1,,yes,cobblemon:nanab_berry
+946,Bramblin,Dead Bush,often,1,,yes,minecraft:dead_bush
+946,Bramblin,Stick,often,1,,yes,minecraft:stick
+946,Bramblin,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+947,Brambleghast,Dead Bush,often,2,,yes,minecraft:dead_bush
+947,Brambleghast,Stick,often,2,,yes,minecraft:stick
+947,Brambleghast,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+948,Toedscool,Brown Mushroom,often,1,,yes,minecraft:brown_mushroom
+948,Toedscool,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+949,Toedscruel,Brown Mushroom,often,2,,yes,minecraft:brown_mushroom
+949,Toedscruel,Yache Berry,sometimes,1,,yes,cobblemon:yache_berry
+950,Klawf,Pinap Berry,sometimes,1,,yes,cobblemon:pinap_berry
+951,Capsakid,Roasted Leek,often,1,,yes,cobblemon:roasted_leek
+951,Capsakid,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+952,Scovillain,Roasted Leek,often,2,,yes,cobblemon:roasted_leek
+952,Scovillain,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+953,Rellor,Mud,often,1,,yes,minecraft:mud
+954,Rabsca,Ender Pearl,often,1,,yes,minecraft:ender_pearl
+955,Flittle,Raw Chicken,often,1,,yes,minecraft:chicken
+955,Flittle,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+956,Espathra,Raw Chicken,often,1,,yes,minecraft:chicken
+956,Espathra,Tanga Berry,sometimes,1,,yes,cobblemon:tanga_berry
+957,Tinkatink,Raw Iron,often,1,,yes,minecraft:raw_iron
+957,Tinkatink,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+958,Tinkatuff,Raw Iron,often,2,,yes,minecraft:raw_iron
+958,Tinkatuff,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+959,Tinkaton,Raw Iron,often,3,,yes,minecraft:raw_iron
+959,Tinkaton,Razz Berry,sometimes,1,,yes,cobblemon:razz_berry
+963,Finizen,Raw Cod,often,1,,yes,minecraft:cod
+964,Palafin,Raw Cod,often,2,,yes,minecraft:cod
+965,Varoom,Iron Nugget,often,1,,yes,minecraft:iron_nugget
+965,Varoom,Black Sludge,sometimes,1,,yes,cobblemon:black_sludge
+965,Varoom,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+966,Revavroom,Iron Nugget,often,2,,yes,minecraft:iron_nugget
+966,Revavroom,Black Sludge,sometimes,1,,yes,cobblemon:black_sludge
+966,Revavroom,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+967,Cyclizar,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+968,Orthworm,Iron Nugget,often,2,,yes,minecraft:iron_nugget
+968,Orthworm,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+969,Glimmet,Amethyst Shard,often,1,,yes,minecraft:amethyst_shard
+969,Glimmet,Float Stone,sometimes,1,,yes,cobblemon:float_stone
+969,Glimmet,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+970,Glimmora,Amethyst Shard,often,2,,yes,minecraft:amethyst_shard
+970,Glimmora,Float Stone,sometimes,1,,yes,cobblemon:float_stone
+970,Glimmora,Shuca Berry,sometimes,1,,yes,cobblemon:shuca_berry
+971,Greavard,Bone,often,2,,yes,minecraft:bone
+971,Greavard,Rotten Flesh,often,1,,yes,minecraft:rotten_flesh
+971,Greavard,Candle,sometimes,1,,yes,minecraft:candle
+971,Greavard,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+972,Houndstone,Bone,often,3,,yes,minecraft:bone
+972,Houndstone,Rotten Flesh,often,2,,yes,minecraft:rotten_flesh
+972,Houndstone,Kasib Berry,sometimes,1,,yes,cobblemon:kasib_berry
+973,Flamigo,Feather,often,2,,yes,minecraft:feather
+973,Flamigo,Raw Chicken,often,1,,yes,minecraft:chicken
+973,Flamigo,Fairy Feather,sometimes,1,,yes,cobblemon:fairy_feather
+973,Flamigo,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+974,Cetoddle,Bone Block,often,1,,yes,minecraft:bone_block
+974,Cetoddle,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+975,Cetitan,Bone Block,often,2,,yes,minecraft:bone_block
+975,Cetitan,Aspear Berry,sometimes,1,,yes,cobblemon:aspear_berry
+976,Veluza,Raw Cod,often,3,,yes,minecraft:cod
+976,Veluza,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+977,Dondozo,Raw Salmon,often,1,,yes,minecraft:salmon
+977,Dondozo,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+978,Tatsugiri,Raw Salmon,often,1,,yes,minecraft:salmon
+978,Tatsugiri,Bone Meal,sometimes,1,,yes,minecraft:bone_meal
+978,Tatsugiri,Haban Berry,sometimes,1,,yes,cobblemon:haban_berry
+979,Annihilape,Muscle Band,sometimes,1,,yes,cobblemon:muscle_band
+979,Annihilape,Payapa Berry,sometimes,1,,yes,cobblemon:payapa_berry
+980,Clodsire,Clay Ball,often,2,,yes,minecraft:clay_ball
+980,Clodsire,Pecha Berry,sometimes,1,,yes,cobblemon:pecha_berry
+981,Farigiraf,Leather,often,2,,yes,minecraft:leather
+981,Farigiraf,Persim Berry,sometimes,1,,yes,cobblemon:persim_berry
+981,Farigiraf,Razor Fang,sometimes,1,,yes,cobblemon:razor_fang
+982,Dudunsparce,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+982,Dudunsparce,Rocky Helmet,sometimes,1,,yes,cobblemon:rocky_helmet
+983,Kingambit,Cheri Berry,sometimes,1,,yes,cobblemon:cheri_berry
+983,Kingambit,Rocky Helmet,sometimes,1,,yes,cobblemon:rocky_helmet
+999,Gimmighoul,Relic Coin,often,48,,yes,cobblemon:relic_coin
+999,Gimmighoul (Roaming Form),Relic Coin,often,1,,yes,cobblemon:relic_coin
+1000,Gholdengo,Relic Coin,often,48,,no,cobblemon:relic_coin
+1012,Poltchageist,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
+1013,Sinistcha,Rawst Berry,sometimes,1,,yes,cobblemon:rawst_berry
