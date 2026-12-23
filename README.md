@@ -97,7 +97,7 @@ A `.jar` is a zip, and its spawn rules are plain JSON, so you can read them your
 - [Crafting recipes with their grids](https://pokerayou.academy/en/cobblemon-crafting-recipes/), [TM recipes](https://pokerayou.academy/en/cobblemon-tm-recipes/) and [drops](https://pokerayou.academy/en/cobblemon-drops/)
 - [Command generator](https://pokerayou.academy/en/cobblemon-command-generator/) for `/spawnpokemon` and `/givepokemon`
 - [Mod checker](https://pokerayou.academy/en/cobblemon-mod-checker/): drop your mods folder, see which mods do not fit Cobblemon 1.8.4. Nothing is uploaded.
-- [Add-ons by use](https://pokerayou.academy/en/cobblemon-addons/): 167 of them in 17 groups, with version, loader and what each one needs.
+- [Add-ons by use](https://pokerayou.academy/en/cobblemon-addons/): 167 of them in 10 groups, with version, loader and what each one needs.
 
 Did you build something with it? Open an issue, we will add it here.
 
