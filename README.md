@@ -22,7 +22,7 @@ The same tables for people: [an Excel workbook](cobblemon-1.8.4-spreadsheet.xlsx
 ## Load it
 
 ```js
-const BASE = 'https://cdn.jsdelivr.net/gh/NYL3E/cobblemon-data@1.8.4/json/';
+const BASE = 'https://cdn.jsdelivr.net/gh/NYL3E/cobblemon-data@1.8.4-2/json/';
 const load = (name) => fetch(`${BASE}${name}.json`).then((r) => r.json());
 
 const spawns = await load('spawns');
@@ -33,14 +33,14 @@ console.log(riolu[0].rarity, riolu[0].biomes);   // rare [ 'minecraft:cherry_gro
 ```python
 import json, urllib.request
 
-BASE = "https://cdn.jsdelivr.net/gh/NYL3E/cobblemon-data@1.8.4/json/"
+BASE = "https://cdn.jsdelivr.net/gh/NYL3E/cobblemon-data@1.8.4-2/json/"
 load = lambda name: json.load(urllib.request.urlopen(f"{BASE}{name}.json"))
 
 french = {p["id"]: p["name"]["fr"] for p in load("pokemon")}
 print(french["bulbasaur"])   # Bulbizarre
 ```
 
-`@1.8.4` never changes. `evolutions.json` and `structures.json` came after it, and `mods.json` is updated as add-ons are: load these three with `@main`, which follows the newest files. [jsDelivr](https://www.jsdelivr.com/) serves the files for free and allows requests from any website.
+`@1.8.4-2` never changes: a correction gets a new number. This one corrected the fishing rules on December 23, 2026, and added `evolutions.json` and `structures.json`; `@1.8.4` still serves the first files. `mods.json` is updated as add-ons are: load it with `@main`, which follows the newest files. [jsDelivr](https://www.jsdelivr.com/) serves the files for free and allows requests from any website.
 
 ## The fields of `spawns.json`
 
@@ -51,13 +51,14 @@ print(french["bulbasaur"])   # Bulbizarre
 | `biomes` | vanilla biomes where the rule works, with the tags unfolded and the excluded biomes removed |
 | `biomeTags` | the raw tags, useful with a biome mod |
 | `position` | `grounded`, `surface`, `submerged`, `seafloor` or `fishing` |
-| `time`, `raining`, `thundering`, `moonPhase`, `canSeeSky`, `skyLight`, `light`, `minY`, `maxY`, `nearbyBlocks`, `structures`, `slimeChunk`, `fishing` | conditions, as the game reads them; a missing field means no condition |
+| `time`, `raining`, `thundering`, `moonPhase`, `canSeeSky`, `light`, `minY`, `maxY`, `nearbyBlocks`, `structures`, `slimeChunk`, `fishing` | conditions, as the game reads them; a missing field means no condition |
+| `skyLight` | light that comes from the sky, from 0 to 15: 0 to 7 means underground, 8 to 15 outdoors, even at night. **On a `fishing` rule, it is the light right above the bobber**, torches and time of day included |
 | `pokeSnack` | `required`: only around a placed Poké Snack. `never`: not around one. Missing: both |
 | `needsMod` | the rule needs a biome, a structure or a block from another mod, so it does nothing with Cobblemon alone |
 | `where` | the same conditions in words, in English and French |
 | `pokemon` | who spawns: `id`, `form`, `alpha`, `level` (lowest and highest), `role` in the herd, `heldItem` |
 
-`nearbyBlocks` means one of these blocks, at most 4 blocks away sideways and 2 up or down.
+`nearbyBlocks` means one of these blocks, at most 4 blocks away sideways and 2 up or down. When fishing, at most 5 blocks from the bobber, in any direction.
 
 ## The fields of `evolutions.json`
 
@@ -75,11 +76,12 @@ print(french["bulbasaur"])   # Bulbizarre
 
 ## What the raw files do not tell you
 
-A `.jar` is a zip, and its spawn rules are plain JSON, so you can read them yourself. Four things surprised us:
+A `.jar` is a zip, and its spawn rules are plain JSON, so you can read them yourself. Five things surprised us:
 
 - **Presets add, they do not restrict.** A rule names presets such as `natural` or `urban`, each with its own conditions. When the rule and the preset both hold a list, the lists are joined and one match is enough: `natural` with `treetop` means on the ground *or* in a tree.
-- **Some tags are empty.** A biome tag points to other tags, and some of those only exist with another mod. 632 of the 5,176 rules do nothing with Cobblemon alone. They look like the others; here they carry `needsMod`.
+- **Some tags are empty.** A biome tag points to other tags, and some of those only exist with another mod. 632 of the 5,176 rules do nothing with Cobblemon alone. They look like the others; here they carry `needsMod`, and so do three rules that ask for a bait no rod accepts.
 - **A release can change the results without changing a rule.** The spawn files of 1.8.3 and 1.8.4 say the same thing, but 1.8.3 lacked seventeen lists of structures, so 459 rules, for 162 Pokémon, could not work.
+- **Fishing reads another light.** A fishing rule with `maxSkyLight: 7` looks like a cave rule. The game compares it with all the light above the bobber, so it also works outside at night, and a torch nearby stops it. The conditions of the presets are ignored too (`urban` asks for no concrete), but what they exclude still counts.
 - **In a herd, the level is not the one of the rule.** It is drawn once for the herd, then kept within the range of each member. `level` gives the result for each Pokémon.
 
 ## Good to know
