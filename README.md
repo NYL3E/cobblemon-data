@@ -17,7 +17,7 @@ Every Pokémon, spawn rule, evolution, drop, TM, recipe, structure, habitat and 
 | [json/rides.json](json/rides.json) | rideable Pokémon on land, in the air and in water: seats, stats, speed | 148 |
 | [json/mods.json](json/mods.json) | the most downloaded add-ons, compared with the code of 1.8.4 | 271 |
 
-The same tables for people: [an Excel workbook](cobblemon-1.8.4-spreadsheet.xlsx) with filters, and [CSV files](csv). Prefer notebooks? The files are also [on Kaggle](https://www.kaggle.com/datasets/pokenyle/cobblemon-data).
+The same tables for people: [an Excel workbook](cobblemon-1.8.4-spreadsheet.xlsx) with filters, [the same workbook in Google Sheets](https://docs.google.com/spreadsheets/d/1JxE57_Lq6D9bBu2fEJ08BXCE3ObPvO4CJOOyfcPY0Bc/edit?usp=sharing) (no account needed), and [CSV files](csv). Prefer notebooks? The files are also [on Kaggle](https://www.kaggle.com/datasets/pokenyle/cobblemon-data).
 
 ## Load it
 
@@ -86,7 +86,8 @@ A `.jar` is a zip, and its spawn rules are plain JSON, so you can read them your
 
 ## Good to know
 
-- Spawn weights and drop percentages are left out on purpose: rarity stops at the game's bucket.
+- Spawn weights and drop percentages are left out on purpose: rarity stops at the game's bucket. The Cobblemon team has them in [its own sheets](https://drive.google.com/drive/folders/10MaF_o9llEstfYKD-WRA8EXWUfHiVqAG), one folder per major version.
+- We compared the team's spawn sheet for 1.8.4 with the files these tables come from, on December 23, 2026. The 2,059 herds and the 2,054 habitat lines are the same, and so are the single spawns of 865 Pokémon out of 874. Eight more only differ because the sheet puts variants on one line. One real difference: Salazzle has four Poké Snack rules in the sheet and none in the 1.8.4 files.
 - Legendary, mythical, Ultra Beast and Paradox Pokémon have no spawn rule in Cobblemon alone.
 - 120 Pokémon have a file but are not in the game yet: `"inGame": false`.
 - A server or a modpack can change all of this with a datapack.
