@@ -1,7 +1,7 @@
 {
  "cobblemon": "1.8.4",
  "minecraft": "1.21.1",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "source": "Files of Cobblemon 1.8.4 (MPL-2.0), no addon",
  "by": "https://pokerayou.academy/en/cobblemon-spreadsheet/",
  "files": [
@@ -537,8 +537,20 @@
   {
    "file": "mods.json",
    "count": 271,
-   "bytes": 56200,
+   "bytes": 57789,
    "what": "Add-ons compared with the code of 1.8.4"
+  },
+  {
+   "file": "evolutions.json",
+   "count": 692,
+   "bytes": 262735,
+   "what": "Every evolution with its conditions, and one plain sentence"
+  },
+  {
+   "file": "structures.json",
+   "count": 36,
+   "bytes": 20001,
+   "what": "Structures added by the mod: biomes, depth, command, contents"
   }
  ]
 }

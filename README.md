@@ -1,16 +1,18 @@
 # Cobblemon data in JSON and CSV
 
-Every Pokémon, spawn rule, drop, TM, recipe, habitat and ride of **Cobblemon 1.8.4** (Minecraft 1.21.1), read from the files of the mod. Names in English and French. No key, no account: load the files straight from a URL, for your Discord bot, your site or your spreadsheet.
+Every Pokémon, spawn rule, evolution, drop, TM, recipe, structure, habitat and ride of **Cobblemon 1.8.4** (Minecraft 1.21.1), read from the files of the mod. Names in English and French. No key, no account: load the files straight from a URL, for your Discord bot, your site or your spreadsheet.
 
 | File | What is inside | Entries |
 |---|---|---:|
 | [json/pokemon.json](json/pokemon.json) | names, types, base stats, abilities, catch rate, egg groups, evolutions with their conditions, forms | 1,025 |
 | [json/spawns.json](json/spawns.json) | every spawn rule: biomes, time, weather, height, light, nearby blocks, structures, levels, herds | 5,176 |
+| [json/evolutions.json](json/evolutions.json) | every evolution: level, item, trade, friendship, time, move, biome, and one plain sentence that sums it up | 692 |
 | [json/learnsets.json](json/learnsets.json) | moves each Pokémon learns: by level, TM, egg, tutor | 1,025 |
 | [json/moves.json](json/moves.json) | type, category, power, accuracy, PP | 795 |
 | [json/drops.json](json/drops.json) | what each Pokémon can leave when it is knocked out | 945 |
 | [json/tms.json](json/tms.json) | recipe of every TM | 334 |
 | [json/recipes.json](json/recipes.json) | crafting grids, Campfire Pot, furnace, brewing stand, smithing table | 523 |
+| [json/structures.json](json/structures.json) | ruins, towers and boats added by the mod: biomes, depth, `/locate` command, contents | 36 |
 | [json/habitats.json](json/habitats.json) | the habitats added in 1.8 and the Pokémon that live there | 51 |
 | [json/rides.json](json/rides.json) | rideable Pokémon on land, in the air and in water: seats, stats, speed | 148 |
 | [json/mods.json](json/mods.json) | the most downloaded add-ons, compared with the code of 1.8.4 | 271 |
@@ -38,7 +40,7 @@ french = {p["id"]: p["name"]["fr"] for p in load("pokemon")}
 print(french["bulbasaur"])   # Bulbizarre
 ```
 
-`@1.8.4` never changes. Replace it with `@main` to follow the newest version of the game. [jsDelivr](https://www.jsdelivr.com/) serves the files for free and allows requests from any website.
+`@1.8.4` never changes. `evolutions.json` and `structures.json` came after it, and `mods.json` is updated as add-ons are: load these three with `@main`, which follows the newest files. [jsDelivr](https://www.jsdelivr.com/) serves the files for free and allows requests from any website.
 
 ## The fields of `spawns.json`
 
@@ -56,6 +58,20 @@ print(french["bulbasaur"])   # Bulbizarre
 | `pokemon` | who spawns: `id`, `form`, `alpha`, `level` (lowest and highest), `role` in the herd, `heldItem` |
 
 `nearbyBlocks` means one of these blocks, at most 4 blocks away sideways and 2 up or down.
+
+## The fields of `evolutions.json`
+
+| Field | Meaning |
+|---|---|
+| `pokemon`, `into` | who evolves and into what, forms included (`Alolan Rattata`) |
+| `method` | `level`, `item` (used on the Pokémon) or `trade` |
+| `minLevel`, `friendship`, `time`, `itemUsed`, `itemHeld`, `move`, `gender`, `biomes` | conditions; a missing field means no condition |
+| `heldItemConsumed` | `true`: the held item is gone after the evolution; missing: the Pokémon keeps it |
+| `leaves` | the item that falls next to the Pokémon when it evolves |
+| `moreInSentence` | `true` on 83 evolutions with a rarer condition (moon, rain, stats, nature, battles, party): it has no field of its own, read `sentence` |
+| `sentence` | the whole condition in words, in English and French |
+
+`minLevel` is a threshold. The game checks a `level` evolution every second for the Pokémon of your party, out of battle: with no `minLevel`, there is no level to gain.
 
 ## What the raw files do not tell you
 
