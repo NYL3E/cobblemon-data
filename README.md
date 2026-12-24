@@ -112,6 +112,8 @@ Did you build something with it? Open an issue, we will add it here.
 
 Les mêmes données avec les colonnes en français : [cobblemon-francais](https://github.com/NYL3E/cobblemon-francais). Les pages pour les joueurs : [pokerayou.academy/donnees](https://pokerayou.academy/donnees/).
 
+Pour les cours de SNT et de NSI, au lycée : [trois exercices corrigés sur ces tables](https://pokerayou.academy/donnees/tp-nsi-pokemon/), au tableur, en Python et en SQL.
+
 ## Licence
 
 Facts read from the files of [Cobblemon](https://gitlab.com/cable-mc/cobblemon), published under MPL 2.0; this repository is shared under the same licence. A link back to this page helps other people find it.
