@@ -106,6 +106,7 @@ A `.jar` is a zip, and its spawn rules are plain JSON, so you can read them your
 - [Breeding calculator](https://pokerayou.academy/en/cobblemon-breeding/): who can breed with whom in Cobbreeding, and the IVs to expect.
 - [Friendship calculator](https://pokerayou.academy/en/cobblemon-friendship/): how many berries, levels or minutes a Pokémon needs, with its starting friendship and its appetite.
 - [Held items](https://pokerayou.academy/en/cobblemon-held-items/): what each of the 126 does, measured in the battle engine of 1.8.4, and where it comes from. The same table as a [CSV](https://pokerayou.academy/outils/donnees/cobblemon-1.8.4-held-items.csv), in English and French.
+- [Experience calculator](https://pokerayou.academy/en/cobblemon-leveling/): wins, candies and best opponents from one level to another. The experience value and growth rate of the 905 Pokémon as a [CSV](https://pokerayou.academy/outils/donnees/cobblemon-1.8.4-experience.csv).
 - [Mod checker](https://pokerayou.academy/en/cobblemon-mod-checker/): drop your mods folder, see which mods do not fit Cobblemon 1.8.4. Nothing is uploaded.
 - [Add-ons by use](https://pokerayou.academy/en/cobblemon-addons/): 167 of them in 10 groups, with version, loader and what each one needs.
 
