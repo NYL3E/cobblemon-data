@@ -96,6 +96,7 @@ A `.jar` is a zip, and its spawn rules are plain JSON, so you can read them your
 ## Tools built with this data
 
 - [Cobblemon MCP server](https://github.com/NYL3E/cobblemon-mcp): your AI assistant (Claude, Codex, Gemini CLI, Cursor) answers from these tables instead of from memory. It runs on your computer.
+- [One search over every guide and table](https://pokerayou.academy/en/): a Pokémon, a move, an item or a recipe
 - [Where every Pokémon spawns](https://pokerayou.academy/en/cobblemon-spawn-locations/), with a search by name and biome
 - [Crafting recipes with their grids](https://pokerayou.academy/en/cobblemon-crafting-recipes/), [TM recipes](https://pokerayou.academy/en/cobblemon-tm-recipes/) and [drops](https://pokerayou.academy/en/cobblemon-drops/)
 - [Command generator](https://pokerayou.academy/en/cobblemon-command-generator/) for `/spawnpokemon` and `/givepokemon`
