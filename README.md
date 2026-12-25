@@ -104,6 +104,7 @@ A `.jar` is a zip, and its spawn rules are plain JSON, so you can read them your
 - [Catch rate calculator](https://pokerayou.academy/en/cobblemon-catch-rate/): the formula of 1.8.4 with every Ball, status and species. [Poké Ball recipes](https://pokerayou.academy/en/cobblemon-poke-balls/), with the three that changed in 1.7.
 - [Settings checker](https://pokerayou.academy/en/cobblemon-config/): what the 118 settings of `main.json` do, and whether the game will read your file.
 - [Breeding calculator](https://pokerayou.academy/en/cobblemon-breeding/): who can breed with whom in Cobbreeding, and the IVs to expect.
+- [Friendship calculator](https://pokerayou.academy/en/cobblemon-friendship/): how many berries, levels or minutes a Pokémon needs, with its starting friendship and its appetite.
 - [Mod checker](https://pokerayou.academy/en/cobblemon-mod-checker/): drop your mods folder, see which mods do not fit Cobblemon 1.8.4. Nothing is uploaded.
 - [Add-ons by use](https://pokerayou.academy/en/cobblemon-addons/): 167 of them in 10 groups, with version, loader and what each one needs.
 
